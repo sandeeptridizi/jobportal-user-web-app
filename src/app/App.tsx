@@ -93,7 +93,6 @@ export default function App() {
     setCurrentScreen(screen);
   };
 
-  // Render authentication screens
   if (!isAuthenticated) {
     switch (currentScreen) {
       case 'login':
@@ -107,7 +106,6 @@ export default function App() {
     }
   }
 
-  // Render main app screens
   switch (currentScreen) {
     case 'dashboard':
       return <Dashboard navigateTo={navigateTo} />;

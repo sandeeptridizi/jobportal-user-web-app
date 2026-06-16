@@ -11,7 +11,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
   const [currentStep, setCurrentStep] = useState(1);
   const [showSuccessModal, setShowSuccessModal] = useState(false);
   const [formData, setFormData] = useState({
-    // Step 1: Personal Information
     firstName: '',
     lastName: '',
     email: '',
@@ -20,13 +19,10 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
     linkedin: '',
     portfolio: '',
     
-    // Step 2: Resume
     resumeFile: null as File | null,
     
-    // Step 3: Cover Letter
     coverLetter: '',
     
-    // Step 4: Additional Questions
     experience: '',
     availability: '',
     salary: '',
@@ -73,7 +69,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
       <Sidebar currentScreen="job-listings" navigateTo={navigateTo} />
       
       <main className="flex-1 p-4 sm:p-6 lg:p-8">
-        {/* Back Button */}
         <button 
           onClick={() => navigateTo('job-view')}
           className="flex items-center gap-2 text-[#6f6f6f] hover:text-[#023047] mb-6 transition-all group"
@@ -82,7 +77,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
           <span>Back to Job Details</span>
         </button>
 
-        {/* Header */}
         <div className="mb-8">
           <div className="flex items-center gap-2 mb-2">
             <h1 className="text-[#000000] text-2xl sm:text-3xl lg:text-4xl">Job Application</h1>
@@ -91,7 +85,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
           <p className="text-[#6f6f6f]">Senior Frontend Developer at TechCorp Inc.</p>
         </div>
 
-        {/* Progress Steps */}
         <div className="mb-8 bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
           <div className="flex items-center justify-between">
             {steps.map((step, index) => {
@@ -128,9 +121,7 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
           </div>
         </div>
 
-        {/* Form Content */}
         <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-[#d3d3d3]/30 mb-6">
-          {/* Step 1: Personal Information */}
           {currentStep === 1 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Personal Information</h2>
@@ -211,7 +202,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
             </div>
           )}
 
-          {/* Step 2: Resume Upload */}
           {currentStep === 2 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Upload Resume</h2>
@@ -241,7 +231,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
             </div>
           )}
 
-          {/* Step 3: Cover Letter */}
           {currentStep === 3 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Cover Letter</h2>
@@ -258,7 +247,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
             </div>
           )}
 
-          {/* Step 4: Additional Questions */}
           {currentStep === 4 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Additional Questions</h2>
@@ -318,7 +306,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
             </div>
           )}
 
-          {/* Step 5: Review & Submit */}
           {currentStep === 5 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Review Your Application</h2>
@@ -380,7 +367,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
           )}
         </div>
 
-        {/* Navigation Buttons */}
         <div className="flex justify-between">
           <button
             onClick={handleBack}
@@ -413,7 +399,6 @@ export function JobApplication({ navigateTo }: JobApplicationProps) {
         </div>
       </main>
 
-      {/* Success Modal */}
       {showSuccessModal && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4">
           <div className="bg-white rounded-3xl p-8 max-w-md w-full mx-auto shadow-2xl border-2 border-[#FFC300]/30 animate-in">

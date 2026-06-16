@@ -10,7 +10,6 @@ interface JobViewProps {
 export function JobView({ navigateTo }: JobViewProps) {
   const [isSaved, setIsSaved] = useState(false);
 
-  // Sample job data - in a real app, this would come from props or API
   const job = {
     id: '1',
     title: 'Senior Frontend Developer',
@@ -60,7 +59,6 @@ export function JobView({ navigateTo }: JobViewProps) {
       <Sidebar currentScreen="job-listings" navigateTo={navigateTo} />
       
       <main className="flex-1 p-4 sm:p-6 lg:p-8">
-        {/* Back Button */}
         <button 
           onClick={() => navigateTo('job-listings')}
           className="flex items-center gap-2 text-[#6f6f6f] hover:text-[#023047] mb-6 transition-all group"
@@ -69,7 +67,6 @@ export function JobView({ navigateTo }: JobViewProps) {
           <span>Back to Jobs</span>
         </button>
 
-        {/* Job Header */}
         <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border-2 border-[#FFC300]/30 mb-6">
           <div className="flex flex-col lg:flex-row gap-6 items-start justify-between">
             <div className="flex gap-4 flex-1">
@@ -138,7 +135,6 @@ export function JobView({ navigateTo }: JobViewProps) {
           </div>
         </div>
 
-        {/* AI Insights */}
         <div className="bg-gradient-to-br from-[#FFC300]/10 to-[#ffdd57]/10 rounded-2xl p-6 border-2 border-[#FFC300]/30 mb-6">
           <div className="flex items-center gap-2 mb-4">
             <Sparkles className="w-5 h-5 text-[#FFC300]" />
@@ -155,15 +151,12 @@ export function JobView({ navigateTo }: JobViewProps) {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {/* Main Content */}
           <div className="lg:col-span-2 space-y-6">
-            {/* Job Description */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">Job Description</h2>
               <p className="text-[#6f6f6f] leading-relaxed">{job.description}</p>
             </div>
 
-            {/* Responsibilities */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">Key Responsibilities</h2>
               <ul className="space-y-3">
@@ -176,7 +169,6 @@ export function JobView({ navigateTo }: JobViewProps) {
               </ul>
             </div>
 
-            {/* Requirements */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">Requirements</h2>
               <ul className="space-y-3">
@@ -189,7 +181,6 @@ export function JobView({ navigateTo }: JobViewProps) {
               </ul>
             </div>
 
-            {/* Benefits */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">Benefits & Perks</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -203,9 +194,7 @@ export function JobView({ navigateTo }: JobViewProps) {
             </div>
           </div>
 
-          {/* Sidebar */}
           <div className="space-y-6">
-            {/* Required Skills */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">Required Skills</h2>
               <div className="flex flex-wrap gap-2">
@@ -220,7 +209,6 @@ export function JobView({ navigateTo }: JobViewProps) {
               </div>
             </div>
 
-            {/* Company Info */}
             <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 shadow-xl text-white">
               <h2 className="text-xl mb-4">About {job.company}</h2>
               <p className="text-[#f6f6f6] text-sm leading-relaxed mb-4">
@@ -242,7 +230,6 @@ export function JobView({ navigateTo }: JobViewProps) {
               </div>
             </div>
 
-            {/* Apply CTA */}
             <div className="bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-2xl p-6 shadow-xl">
               <h3 className="text-[#023047] text-lg mb-2">Ready to Apply?</h3>
               <p className="text-[#023047]/80 text-sm mb-4">

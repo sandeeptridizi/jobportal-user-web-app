@@ -21,7 +21,6 @@ export function JobListings({ navigateTo }: JobListingsProps) {
     salary: 'all'
   });
 
-  // All Jobs Data
   const allJobs = [
     {
       id: '1',
@@ -97,10 +96,8 @@ export function JobListings({ navigateTo }: JobListingsProps) {
     }
   ];
 
-  // AI Matched Jobs (high match percentage)
   const aiMatchedJobs = allJobs.filter(job => job.match >= 90);
 
-  // Recent Jobs (posted within last 24 hours)
   const recentJobs = allJobs.filter(job => 
     job.postedDate.includes('hours ago') || job.postedDate === '1 day ago'
   );
@@ -195,7 +192,6 @@ export function JobListings({ navigateTo }: JobListingsProps) {
             </div>
           </div>
 
-          {/* Search & Filters */}
           {activeTab !== 'applied' && (
             <div className="mb-6">
               <div className="flex flex-col sm:flex-row gap-4">
@@ -278,7 +274,6 @@ export function JobListings({ navigateTo }: JobListingsProps) {
             )}
           </div>
 
-          {/* Job Cards */}
           <div className="space-y-4">
             {activeTab === 'applied' ? (
               // Applied Jobs View
@@ -333,7 +328,6 @@ export function JobListings({ navigateTo }: JobListingsProps) {
                 </div>
               ))
             ) : (
-              // Regular Jobs View (All, AI Matched, Recent)
               getCurrentJobs().map((job) => (
                 <div 
                   key={job.id} 

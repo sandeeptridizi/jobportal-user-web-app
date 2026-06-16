@@ -53,7 +53,6 @@ export function Saved({ navigateTo }: SavedProps) {
   const [activeTab, setActiveTab] = useState<'jobs' | 'internships'>('jobs');
   const [searchQuery, setSearchQuery] = useState('');
 
-  // Mock saved jobs data
   const savedJobs: SavedJob[] = [
     {
       id: '1',
@@ -105,7 +104,6 @@ export function Saved({ navigateTo }: SavedProps) {
     },
   ];
 
-  // Mock saved internships data
   const savedInternships: SavedInternship[] = [
     {
       id: '1',
@@ -146,7 +144,6 @@ export function Saved({ navigateTo }: SavedProps) {
   ];
 
   const handleRemoveSaved = (id: string, type: 'job' | 'internship') => {
-    // Handle remove from saved
     console.log(`Removing ${type} with id: ${id}`);
   };
 
@@ -158,7 +155,6 @@ export function Saved({ navigateTo }: SavedProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8">
-          {/* Header */}
           <div className="mb-8">
             <div className="flex items-center gap-3 mb-3">
               <div className="w-12 h-12 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center shadow-lg">
@@ -173,7 +169,6 @@ export function Saved({ navigateTo }: SavedProps) {
             </div>
           </div>
 
-          {/* Tabs */}
           <div className="bg-white rounded-2xl shadow-sm border border-[#d3d3d3]/30 mb-6">
             <div className="flex border-b border-[#d3d3d3]/30">
               <button
@@ -225,7 +220,6 @@ export function Saved({ navigateTo }: SavedProps) {
               </button>
             </div>
 
-            {/* Search Bar */}
             <div className="p-4">
               <div className="relative">
                 <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-[#6f6f6f]" />
@@ -240,7 +234,6 @@ export function Saved({ navigateTo }: SavedProps) {
             </div>
           </div>
 
-          {/* Content */}
           {activeTab === 'jobs' ? (
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
               {savedJobs.map((job) => (
@@ -248,7 +241,6 @@ export function Saved({ navigateTo }: SavedProps) {
                   key={job.id}
                   className="bg-white rounded-2xl p-6 border border-[#d3d3d3]/30 hover:border-[#FFC300]/50 hover:shadow-lg transition-all group"
                 >
-                  {/* Header */}
                   <div className="flex items-start justify-between mb-4">
                     <div className="flex gap-4">
                       <div className="w-14 h-14 bg-[#f6f6f6] rounded-xl flex items-center justify-center border border-[#d3d3d3]/30 overflow-hidden flex-shrink-0">
@@ -265,7 +257,6 @@ export function Saved({ navigateTo }: SavedProps) {
                       </div>
                     </div>
 
-                    {/* AI Match Badge */}
                     <div className="bg-gradient-to-r from-[#FFC300]/20 to-[#ffdd57]/20 px-3 py-1.5 rounded-full border border-[#FFC300]/30">
                       <div className="flex items-center gap-1">
                         <Sparkles className="w-3 h-3 text-[#FFC300]" />
@@ -274,7 +265,6 @@ export function Saved({ navigateTo }: SavedProps) {
                     </div>
                   </div>
 
-                  {/* Details */}
                   <div className="space-y-2 mb-4">
                     <div className="flex items-center gap-2 text-[#6f6f6f] text-sm">
                       <MapPin className="w-4 h-4" />
@@ -294,7 +284,6 @@ export function Saved({ navigateTo }: SavedProps) {
                     </div>
                   </div>
 
-                  {/* Footer */}
                   <div className="flex items-center justify-between pt-4 border-t border-[#d3d3d3]/30">
                     <div className="flex items-center gap-1 text-[#6f6f6f] text-xs">
                       <Bookmark className="w-3 h-3 fill-[#FFC300] text-[#FFC300]" />
@@ -328,7 +317,6 @@ export function Saved({ navigateTo }: SavedProps) {
                   key={internship.id}
                   className="bg-white rounded-2xl p-6 border border-[#d3d3d3]/30 hover:border-[#FFC300]/50 hover:shadow-lg transition-all group"
                 >
-                  {/* Header */}
                   <div className="flex items-start justify-between mb-4">
                     <div className="flex gap-4">
                       <div className="w-14 h-14 bg-[#f6f6f6] rounded-xl flex items-center justify-center border border-[#d3d3d3]/30 overflow-hidden flex-shrink-0">
@@ -345,7 +333,6 @@ export function Saved({ navigateTo }: SavedProps) {
                       </div>
                     </div>
 
-                    {/* AI Match Badge */}
                     <div className="bg-gradient-to-r from-[#FFC300]/20 to-[#ffdd57]/20 px-3 py-1.5 rounded-full border border-[#FFC300]/30">
                       <div className="flex items-center gap-1">
                         <Sparkles className="w-3 h-3 text-[#FFC300]" />
@@ -354,7 +341,6 @@ export function Saved({ navigateTo }: SavedProps) {
                     </div>
                   </div>
 
-                  {/* Details */}
                   <div className="space-y-2 mb-4">
                     <div className="flex items-center gap-2 text-[#6f6f6f] text-sm">
                       <MapPin className="w-4 h-4" />
@@ -374,7 +360,6 @@ export function Saved({ navigateTo }: SavedProps) {
                     </div>
                   </div>
 
-                  {/* Footer */}
                   <div className="flex items-center justify-between pt-4 border-t border-[#d3d3d3]/30">
                     <div className="flex items-center gap-1 text-[#6f6f6f] text-xs">
                       <Bookmark className="w-3 h-3 fill-[#FFC300] text-[#FFC300]" />
@@ -403,7 +388,6 @@ export function Saved({ navigateTo }: SavedProps) {
             </div>
           )}
 
-          {/* Empty State */}
           {((activeTab === 'jobs' && savedJobs.length === 0) || 
             (activeTab === 'internships' && savedInternships.length === 0)) && (
             <div className="bg-white rounded-2xl p-12 border border-[#d3d3d3]/30 text-center">

@@ -51,7 +51,6 @@ export function PaymentSuccess({ navigateTo }: PaymentSuccessProps) {
               <p className="text-[#6f6f6f] text-lg">Your interview session has been booked</p>
             </div>
 
-            {/* Booking Confirmation Card */}
             <div className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 overflow-hidden mb-6">
               <div className="bg-gradient-to-r from-[#FFC300] to-[#ffdd57] p-6">
                 <div className="flex items-center justify-between">
@@ -63,7 +62,6 @@ export function PaymentSuccess({ navigateTo }: PaymentSuccessProps) {
               </div>
 
               <div className="p-8">
-                {/* Tutor Info */}
                 <div className="flex items-center gap-4 mb-8 pb-8 border-b border-[#d3d3d3]/30">
                   <div className="text-6xl">{booking.tutor.image}</div>
                   <div>
@@ -72,7 +70,6 @@ export function PaymentSuccess({ navigateTo }: PaymentSuccessProps) {
                   </div>
                 </div>
 
-                {/* Session Details */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                   <div className="flex items-start gap-3">
                     <div className="w-12 h-12 bg-gradient-to-r from-[#023047]/10 to-[#034563]/10 rounded-xl flex items-center justify-center flex-shrink-0">
@@ -117,7 +114,6 @@ export function PaymentSuccess({ navigateTo }: PaymentSuccessProps) {
                   </div>
                 </div>
 
-                {/* Action Buttons */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   <button className="px-6 py-3 bg-gradient-to-r from-[#023047] to-[#034563] text-white rounded-xl hover:shadow-lg transition-all flex items-center justify-center gap-2 font-medium">
                     <Download className="w-5 h-5" />
@@ -137,7 +133,6 @@ export function PaymentSuccess({ navigateTo }: PaymentSuccessProps) {
               </div>
             </div>
 
-            {/* Next Steps */}
             <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-8 shadow-xl border border-[#FFC300]/30 mb-6">
               <div className="flex items-start gap-4 mb-6">
                 <div className="w-12 h-12 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center flex-shrink-0">
@@ -192,7 +187,6 @@ export function PaymentSuccess({ navigateTo }: PaymentSuccessProps) {
               </div>
             </div>
 
-            {/* Navigation Buttons */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <button
                 onClick={() => navigateTo('dashboard')}
@@ -211,7 +205,6 @@ export function PaymentSuccess({ navigateTo }: PaymentSuccessProps) {
               </button>
             </div>
 
-            {/* Rate Experience Prompt */}
             <div className="mt-8 bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30 text-center">
               <Star className="w-12 h-12 text-[#FFC300] mx-auto mb-3" />
               <h3 className="text-[#000000] font-medium mb-2">After Your Session</h3>

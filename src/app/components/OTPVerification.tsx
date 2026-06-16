@@ -46,7 +46,6 @@ export function OTPVerification({ onVerified }: OTPVerificationProps) {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#023047] via-[#023047] to-[#034563] flex items-center justify-center p-4 relative overflow-hidden">
-      {/* Animated background */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-20 left-20 w-72 h-72 bg-[#FFC300] rounded-full mix-blend-multiply filter blur-xl opacity-10 animate-blob"></div>
         <div className="absolute bottom-20 right-20 w-72 h-72 bg-[#FFC300] rounded-full mix-blend-multiply filter blur-xl opacity-10 animate-blob animation-delay-2000"></div>

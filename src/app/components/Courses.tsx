@@ -318,7 +318,6 @@ export function Courses({ navigateTo }: CoursesProps) {
   const handleSubmitEnquiry = (e: React.FormEvent) => {
     e.preventDefault();
     setShowEnquiryModal(false);
-    // Handle enquiry submission
   };
 
   const getMatchColor = (match: number) => {
@@ -335,7 +334,6 @@ export function Courses({ navigateTo }: CoursesProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8">
-          {/* Header */}
           <div className="mb-6">
             <div className="flex items-center gap-3 mb-2">
               <h1 className="text-[#000000] text-2xl sm:text-3xl lg:text-4xl">Featured Courses</h1>
@@ -346,7 +344,6 @@ export function Courses({ navigateTo }: CoursesProps) {
             <p className="text-[#6f6f6f]">Explore AI-recommended courses to boost your career</p>
           </div>
 
-          {/* Tab Navigation */}
           <div className="mb-6">
             <div className="inline-flex bg-white border-2 border-[#d3d3d3] rounded-xl p-1 shadow-md">
               <button
@@ -389,7 +386,6 @@ export function Courses({ navigateTo }: CoursesProps) {
             </div>
           </div>
 
-          {/* Search & View Toggle */}
           <div className="mb-6">
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex-1 relative group">
@@ -437,7 +433,6 @@ export function Courses({ navigateTo }: CoursesProps) {
               </div>
             </div>
 
-            {/* Filters */}
             {showFilters && (
               <div className="mt-4 p-6 bg-white rounded-xl border-2 border-[#d3d3d3] shadow-lg">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -516,7 +511,6 @@ export function Courses({ navigateTo }: CoursesProps) {
             )}
           </div>
 
-          {/* Courses Grid/List */}
           <div className={viewMode === 'grid' ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' : 'space-y-6'}>
             {courses.map((course) => (
               <div 
@@ -525,7 +519,6 @@ export function Courses({ navigateTo }: CoursesProps) {
                   viewMode === 'list' ? 'flex flex-col md:flex-row' : ''
                 }`}
               >
-                {/* Course Image */}
                 <div className={`relative overflow-hidden ${viewMode === 'list' ? 'md:w-80 h-48 md:h-auto' : 'h-48'}`}>
                   <img 
                     src={course.image} 
@@ -549,7 +542,6 @@ export function Courses({ navigateTo }: CoursesProps) {
                   </div>
                 </div>
 
-                {/* Course Content */}
                 <div className={`p-6 flex-1 flex flex-col ${viewMode === 'list' ? 'justify-between' : ''}`}>
                   <div>
                     <div className="flex items-center gap-2 mb-2">
@@ -625,7 +617,6 @@ export function Courses({ navigateTo }: CoursesProps) {
         </div>
       </main>
 
-      {/* Enquiry Modal */}
       {showEnquiryModal && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4">
           <div className="bg-white rounded-3xl p-8 max-w-md w-full mx-auto shadow-2xl border-2 border-[#FFC300]/30">

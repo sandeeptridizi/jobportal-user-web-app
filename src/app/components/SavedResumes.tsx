@@ -25,7 +25,6 @@ interface SavedResumesProps {
 export function SavedResumes({ navigateTo }: SavedResumesProps) {
   const [selectedResume, setSelectedResume] = useState<string | null>(null);
 
-  // Mock saved resumes data
   const savedResumes = [
     {
       id: '1',
@@ -107,7 +106,6 @@ export function SavedResumes({ navigateTo }: SavedResumesProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Header */}
           <div className="mb-6">
             <div className="flex items-center justify-between flex-wrap gap-4">
               <div>
@@ -130,7 +128,6 @@ export function SavedResumes({ navigateTo }: SavedResumesProps) {
             </div>
           </div>
 
-          {/* Stats Cards */}
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <div className="flex items-center justify-between mb-2">
@@ -169,14 +166,12 @@ export function SavedResumes({ navigateTo }: SavedResumesProps) {
             </div>
           </div>
 
-          {/* Resumes Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
             {savedResumes.map((resume) => (
               <div
                 key={resume.id}
                 className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 overflow-hidden hover:border-[#FFC300]/50 transition-all group"
               >
-                {/* Resume Preview */}
                 <div className="bg-gradient-to-br from-[#f6f6f6] to-white p-6 h-64 relative overflow-hidden">
                   {resume.isPrimary && (
                     <div className="absolute top-3 right-3 z-10">
@@ -187,7 +182,6 @@ export function SavedResumes({ navigateTo }: SavedResumesProps) {
                     </div>
                   )}
 
-                  {/* Mock Resume Document */}
                   <div className="bg-white border-2 border-[#d3d3d3] rounded-lg h-full p-4 shadow-lg group-hover:scale-105 transition-transform duration-300">
                     <div className="h-4 bg-gradient-to-r from-[#023047] to-[#034563] rounded mb-2"></div>
                     <div className="h-2 bg-[#d3d3d3]/50 rounded w-3/4 mb-1"></div>
@@ -203,7 +197,6 @@ export function SavedResumes({ navigateTo }: SavedResumesProps) {
                   </div>
                 </div>
 
-                {/* Resume Details */}
                 <div className="p-6">
                   <h3 className="text-[#000000] mb-2 line-clamp-1">{resume.name}</h3>
                   
@@ -228,7 +221,6 @@ export function SavedResumes({ navigateTo }: SavedResumesProps) {
                     </div>
                   </div>
 
-                  {/* Action Buttons */}
                   <div className="grid grid-cols-2 gap-2">
                     <button
                       onClick={() => handleEdit(resume.id)}
@@ -247,7 +239,6 @@ export function SavedResumes({ navigateTo }: SavedResumesProps) {
                     </button>
                   </div>
 
-                  {/* More Actions */}
                   <div className="mt-3 pt-3 border-t border-[#d3d3d3]/30">
                     <div className="flex items-center justify-between gap-2">
                       <button
@@ -279,7 +270,6 @@ export function SavedResumes({ navigateTo }: SavedResumesProps) {
             ))}
           </div>
 
-          {/* AI Tips */}
           <div className="mt-8 bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 sm:p-8 shadow-xl border border-[#FFC300]/30">
             <div className="flex items-start gap-4">
               <div className="w-12 h-12 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center flex-shrink-0">

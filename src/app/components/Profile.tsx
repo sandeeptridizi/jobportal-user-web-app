@@ -70,7 +70,6 @@ export function Profile({ navigateTo }: ProfileProps) {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {/* Profile Card */}
           <div className="lg:col-span-1">
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30 sticky top-8">
               <div className="text-center mb-6">
@@ -124,9 +123,7 @@ export function Profile({ navigateTo }: ProfileProps) {
             </div>
           </div>
 
-          {/* Profile Details */}
           <div className="lg:col-span-2 space-y-6">
-            {/* About Me */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <div className="flex items-center gap-2 mb-4">
                 <h3 className="text-[#000000]">About Me</h3>
@@ -143,7 +140,6 @@ export function Profile({ navigateTo }: ProfileProps) {
               )}
             </div>
 
-            {/* Skills */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <div className="flex items-center gap-2 mb-4">
                 <Award className="w-5 h-5 text-[#FFC300]" />
@@ -166,7 +162,6 @@ export function Profile({ navigateTo }: ProfileProps) {
               </div>
             </div>
 
-            {/* Work Experience */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <div className="flex items-center gap-2 mb-4">
                 <Briefcase className="w-5 h-5 text-[#FFC300]" />
@@ -194,7 +189,6 @@ export function Profile({ navigateTo }: ProfileProps) {
               </div>
             </div>
 
-            {/* Education */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <div className="flex items-center gap-2 mb-4">
                 <Award className="w-5 h-5 text-[#FFC300]" />

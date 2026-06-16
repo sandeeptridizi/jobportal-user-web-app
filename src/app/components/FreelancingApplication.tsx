@@ -87,7 +87,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
       <Sidebar currentScreen="freelancing" navigateTo={navigateTo} />
       
       <main className="flex-1 p-4 sm:p-6 lg:p-8">
-        {/* Header */}
         <div className="mb-8">
           <button
             onClick={() => navigateTo('freelancing')}
@@ -107,7 +106,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
         </div>
 
         <div className="max-w-5xl mx-auto">
-          {/* Project Overview Card */}
           <div className="bg-white rounded-2xl shadow-lg border-2 border-[#FFC300]/30 p-6 mb-6">
             <div className="flex items-start gap-4">
               <div className="w-14 h-14 bg-gradient-to-r from-[#023047] to-[#034563] rounded-xl flex items-center justify-center flex-shrink-0">
@@ -152,9 +150,7 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
             </div>
           </div>
 
-          {/* Application Form */}
           <div className="space-y-6">
-            {/* Cover Letter */}
             <div className="bg-white rounded-2xl shadow-lg border border-[#d3d3d3]/30 p-6">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-gradient-to-r from-[#023047] to-[#034563] rounded-xl flex items-center justify-center">
@@ -172,7 +168,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
               />
             </div>
 
-            {/* Portfolio Section */}
             <div className="bg-white rounded-2xl shadow-lg border border-[#d3d3d3]/30 p-6">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center">
@@ -182,7 +177,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
               </div>
               <p className="text-[#6f6f6f] text-sm mb-6">Showcase your relevant work</p>
 
-              {/* Portfolio Links */}
               <div className="mb-6">
                 <label className="block text-[#000000] mb-3 font-medium">Portfolio Links</label>
                 <div className="space-y-3">
@@ -217,7 +211,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
                 </button>
               </div>
 
-              {/* Portfolio Files */}
               <div>
                 <label className="block text-[#000000] mb-3 font-medium">Upload Work Samples</label>
                 <div className="border-2 border-dashed border-[#d3d3d3] rounded-xl p-8 text-center hover:border-[#FFC300] transition-all cursor-pointer bg-[#f6f6f6]/30">
@@ -236,7 +229,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
                   </label>
                 </div>
 
-                {/* Uploaded Files */}
                 {formData.portfolioFiles.length > 0 && (
                   <div className="mt-4 space-y-2">
                     {formData.portfolioFiles.map((file, index) => (
@@ -263,7 +255,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
               </div>
             </div>
 
-            {/* Pricing Section */}
             <div className="bg-white rounded-2xl shadow-lg border border-[#d3d3d3]/30 p-6">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center">
@@ -274,7 +265,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
               <p className="text-[#6f6f6f] text-sm mb-6">Set your rates and project timeline</p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {/* Left Column */}
                 <div className="space-y-4">
                   <div>
                     <label className="block text-[#000000] mb-2 font-medium">Proposed Budget *</label>
@@ -326,7 +316,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
                   )}
                 </div>
 
-                {/* Right Column */}
                 <div className="space-y-4">
                   <div>
                     <label className="block text-[#000000] mb-2 font-medium">Project Timeline *</label>
@@ -371,7 +360,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
               </div>
             </div>
 
-            {/* Submit Button */}
             <div className="flex gap-4">
               <button
                 onClick={() => navigateTo('freelancing')}
@@ -391,7 +379,6 @@ export function FreelancingApplication({ navigateTo }: FreelancingApplicationPro
         </div>
       </main>
 
-      {/* Success Modal */}
       {showSuccessModal && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4">
           <div className="bg-white rounded-3xl p-8 max-w-md w-full mx-auto shadow-2xl border-2 border-[#FFC300]/30 animate-in">

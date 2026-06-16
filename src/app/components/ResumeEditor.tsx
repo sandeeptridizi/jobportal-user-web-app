@@ -33,7 +33,6 @@ interface ResumeEditorProps {
 
 type EditorSection = 'personal' | 'education' | 'experience' | 'skills' | 'projects' | 'additional' | 'customize';
 
-// Resume color themes
 const colorThemes = [
   { id: 'professional', name: 'Professional Blue', primary: '#023047', secondary: '#FFC300', accent: '#034563', text: '#000000' },
   { id: 'modern', name: 'Modern Purple', primary: '#6366f1', secondary: '#a855f7', accent: '#8b5cf6', text: '#1f2937' },
@@ -45,7 +44,6 @@ const colorThemes = [
   { id: 'sunset', name: 'Sunset Orange', primary: '#ea580c', secondary: '#fbbf24', accent: '#c2410c', text: '#000000' }
 ];
 
-// Font options
 const fontOptions = [
   { id: 'inter', name: 'Inter', family: 'Inter, sans-serif', style: 'Modern & Clean' },
   { id: 'roboto', name: 'Roboto', family: 'Roboto, sans-serif', style: 'Professional' },
@@ -57,7 +55,6 @@ const fontOptions = [
   { id: 'merriweather', name: 'Merriweather', family: 'Merriweather, serif', style: 'Traditional' }
 ];
 
-// Template layouts
 const templateLayouts = [
   { id: 'modern', name: 'Modern', description: 'Clean two-column layout', thumbnail: '📄' },
   { id: 'classic', name: 'Classic', description: 'Traditional single column', thumbnail: '📋' },
@@ -75,7 +72,6 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
   const [selectedFont, setSelectedFont] = useState(fontOptions[0]);
   const [selectedTemplate, setSelectedTemplate] = useState(templateLayouts[0]);
 
-  // Resume data
   const [personalInfo, setPersonalInfo] = useState({
     fullName: 'John Doe',
     title: 'Senior Frontend Developer',
@@ -173,7 +169,7 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
   };
 
   const handlePreview = () => {
-    navigateTo('resume-builder'); // Navigate to preview
+    navigateTo('resume-builder'); 
   };
 
   const renderPersonalInfo = () => (
@@ -281,7 +277,6 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
 
   const renderCustomize = () => (
     <div className="space-y-6">
-      {/* Template Layout */}
       <div>
         <h3 className="text-[#000000] text-xl mb-4 flex items-center gap-2">
           <Layout className="w-5 h-5 text-[#FFC300]" />
@@ -312,7 +307,6 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
         </div>
       </div>
 
-      {/* Color Theme */}
       <div>
         <h3 className="text-[#000000] text-xl mb-4 flex items-center gap-2">
           <Palette className="w-5 h-5 text-[#FFC300]" />
@@ -346,7 +340,6 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
         </div>
       </div>
 
-      {/* Font Family */}
       <div>
         <h3 className="text-[#000000] text-xl mb-4 flex items-center gap-2">
           <Type className="w-5 h-5 text-[#FFC300]" />
@@ -380,7 +373,6 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
         </div>
       </div>
 
-      {/* Preview with Current Settings */}
       <div className="p-6 bg-gradient-to-br from-[#f6f6f6] to-white rounded-2xl border-2 border-[#d3d3d3]">
         <h3 className="text-[#000000] text-xl mb-4 flex items-center gap-2">
           <Eye className="w-5 h-5 text-[#FFC300]" />
@@ -431,7 +423,6 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Header */}
           <div className="mb-6">
             <div className="flex items-center justify-between flex-wrap gap-4">
               <div className="flex items-center gap-4">
@@ -481,7 +472,6 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
-            {/* Section Navigation */}
             <div className="lg:col-span-1">
               <div className="bg-white rounded-2xl p-4 shadow-xl border border-[#d3d3d3]/30 sticky top-24">
                 <h3 className="text-[#000000] font-medium mb-4 px-2">Resume Sections</h3>
@@ -505,7 +495,6 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
                   })}
                 </div>
 
-                {/* Quick Actions */}
                 <div className="mt-6 pt-6 border-t border-[#d3d3d3]/30">
                   <h4 className="text-[#6f6f6f] text-sm font-medium mb-3 px-2">Quick Actions</h4>
                   <div className="space-y-2">
@@ -526,13 +515,11 @@ export function ResumeEditor({ navigateTo }: ResumeEditorProps) {
               </div>
             </div>
 
-            {/* Content Area */}
             <div className="lg:col-span-3">
               <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-[#d3d3d3]/30">
                 {renderContent()}
               </div>
 
-              {/* AI Suggestions Panel */}
               <div className="mt-6 bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 shadow-xl border border-[#FFC300]/30">
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center flex-shrink-0">

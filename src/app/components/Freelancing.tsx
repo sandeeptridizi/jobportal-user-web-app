@@ -235,7 +235,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8">
-          {/* Header */}
           <div className="mb-8">
           <div className="flex items-center gap-3 mb-2">
             <h1 className="text-[#000000] text-2xl sm:text-3xl lg:text-4xl">Freelance Projects</h1>
@@ -246,7 +245,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
           <p className="text-[#6f6f6f]">Find AI-matched freelance opportunities that suit your skills</p>
         </div>
 
-        {/* Stats Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
           <div className="bg-white p-4 rounded-xl border-2 border-[#d3d3d3]/30 shadow-md">
             <div className="flex items-center justify-between">
@@ -297,7 +295,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
           </div>
         </div>
 
-        {/* Search & Filters */}
         <div className="mb-6">
           <div className="flex flex-col sm:flex-row gap-4">
             <div className="flex-1 relative group">
@@ -320,7 +317,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
             </button>
           </div>
 
-          {/* Filters */}
           {showFilters && (
             <div className="mt-4 p-6 bg-white rounded-xl border-2 border-[#d3d3d3] shadow-lg">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -398,7 +394,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
           )}
         </div>
 
-        {/* Projects List */}
         <div className="space-y-4">
           {freelanceProjects.map((project) => {
             const CategoryIcon = getCategoryIcon(project.category);
@@ -409,7 +404,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
                 className="bg-white rounded-2xl shadow-lg border border-[#d3d3d3]/30 hover:border-[#FFC300]/50 transition-all overflow-hidden group"
               >
                 <div className="p-6">
-                  {/* Project Header */}
                   <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 mb-4">
                     <div className="flex-1">
                       <div className="flex items-start gap-3 mb-3">
@@ -466,7 +460,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
                             ))}
                           </div>
 
-                          {/* Project Details */}
                           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-4">
                             <div className="flex items-center gap-2">
                               <DollarSign className="w-4 h-4 text-[#FFC300]" />
@@ -498,7 +491,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
                             </div>
                           </div>
 
-                          {/* Tags */}
                           <div className="flex flex-wrap gap-2">
                             <span className="px-3 py-1 bg-gradient-to-r from-[#023047]/10 to-[#034563]/10 text-[#023047] rounded-lg text-xs font-medium border border-[#023047]/20">
                               {project.category}
@@ -515,7 +507,6 @@ export function Freelancing({ navigateTo }: FreelancingProps) {
                     </div>
                   </div>
 
-                  {/* Action Button */}
                   <div className="flex justify-end pt-4 border-t border-[#d3d3d3]/30">
                     <button
                       onClick={() => navigateTo('freelancing-application')}

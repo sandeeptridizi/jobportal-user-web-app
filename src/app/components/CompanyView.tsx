@@ -11,7 +11,6 @@ interface CompanyViewProps {
 export function CompanyView({ navigateTo }: CompanyViewProps) {
   const [activeTab, setActiveTab] = useState<'jobs' | 'internships'>('jobs');
 
-  // Mock company data
   const company = {
     name: 'TechCorp Inc.',
     logo: '🏢',
@@ -116,7 +115,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8">
-          {/* Back Button */}
           <button
             onClick={() => navigateTo('applied-companies')}
             className="mb-6 flex items-center gap-2 text-[#6f6f6f] hover:text-[#023047] transition-colors"
@@ -125,7 +123,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
             <span>Back to Companies</span>
           </button>
 
-          {/* Company Header */}
           <div className="bg-white rounded-2xl p-8 shadow-xl border border-[#d3d3d3]/30 mb-6">
             <div className="flex flex-col md:flex-row gap-6 items-start">
               <div className="w-24 h-24 bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl flex items-center justify-center text-4xl shadow-lg">
@@ -172,9 +169,7 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
             </div>
           </div>
 
-          {/* Company Info Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
-            {/* Culture */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <div className="flex items-center gap-2 mb-4">
                 <TrendingUp className="w-5 h-5 text-[#FFC300]" />
@@ -183,7 +178,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
               <p className="text-[#6f6f6f] text-sm">{company.culture}</p>
             </div>
 
-            {/* Open Positions */}
             <div className="bg-gradient-to-br from-[#FFC300]/10 to-[#ffdd57]/10 rounded-2xl p-6 shadow-xl border border-[#FFC300]/30">
               <div className="flex items-center gap-2 mb-4">
                 <Briefcase className="w-5 h-5 text-[#FFC300]" />
@@ -195,7 +189,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
               </div>
             </div>
 
-            {/* Your Applications */}
             <div className="bg-gradient-to-br from-[#023047]/5 to-[#034563]/5 rounded-2xl p-6 shadow-xl border border-[#023047]/10">
               <div className="flex items-center gap-2 mb-4">
                 <Sparkles className="w-5 h-5 text-[#023047]" />
@@ -208,7 +201,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
             </div>
           </div>
 
-          {/* Benefits */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30 mb-6">
             <h3 className="text-[#000000] mb-4">Benefits & Perks</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -221,14 +213,12 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
             </div>
           </div>
 
-          {/* Open Positions Section */}
           <div className="mb-6">
             <div className="flex items-center gap-2 mb-4">
               <h2 className="text-[#000000] text-xl sm:text-2xl">Open Positions</h2>
               <Sparkles className="w-5 h-5 text-[#FFC300] animate-pulse" />
             </div>
 
-            {/* Tabs */}
             <div className="bg-white rounded-2xl p-2 shadow-lg border border-[#d3d3d3]/30 mb-6">
               <div className="grid grid-cols-2 gap-2">
                 <button
@@ -270,7 +260,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
               </div>
             </div>
 
-            {/* Positions List */}
             <div className="space-y-4">
               {currentPositions.map((position) => (
                 <div 
@@ -278,7 +267,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
                   className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30 hover:shadow-2xl hover:border-[#FFC300]/50 transition-all group"
                 >
                   <div className="flex flex-col lg:flex-row gap-6">
-                    {/* Left Content */}
                     <div className="flex-1">
                       <div className="flex items-start justify-between gap-4 mb-3">
                         <div>
@@ -307,7 +295,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
                           </div>
                         </div>
 
-                        {/* AI Match Badge */}
                         <div className="flex-shrink-0">
                           <div className={`relative w-16 h-16 rounded-xl bg-gradient-to-br ${getMatchColor(position.matchPercentage)} p-0.5 shadow-lg`}>
                             <div className="w-full h-full bg-white rounded-xl flex flex-col items-center justify-center">
@@ -320,7 +307,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
 
                       <p className="text-[#6f6f6f] text-sm mb-4">{position.description}</p>
 
-                      {/* Requirements */}
                       <div className="flex flex-wrap gap-2 mb-4">
                         {position.requirements.map((req, idx) => (
                           <span 
@@ -338,7 +324,6 @@ export function CompanyView({ navigateTo }: CompanyViewProps) {
                       </div>
                     </div>
 
-                    {/* Action Buttons */}
                     <div className="flex lg:flex-col gap-3 justify-end items-end lg:items-stretch">
                       <button
                         onClick={() => navigateTo(activeTab === 'jobs' ? 'job-view' : 'internship-view')}

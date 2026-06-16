@@ -77,7 +77,6 @@ export function Settings({ navigateTo }: SettingsProps) {
         </div>
 
         <div className="space-y-6">
-          {/* Notifications */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center shadow-lg">
@@ -121,7 +120,6 @@ export function Settings({ navigateTo }: SettingsProps) {
               })}
             </div>
 
-            {/* Email Frequency */}
             <div className="mt-6 pt-6 border-t border-[#d3d3d3]/30">
               <label className="block text-[#000000] mb-3 font-medium">Email Frequency</label>
               <select
@@ -137,7 +135,6 @@ export function Settings({ navigateTo }: SettingsProps) {
             </div>
           </div>
 
-          {/* Privacy */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-[#023047] to-[#034563] rounded-xl flex items-center justify-center shadow-lg">
@@ -164,7 +161,6 @@ export function Settings({ navigateTo }: SettingsProps) {
             </div>
           </div>
 
-          {/* Security */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center shadow-lg">
@@ -201,7 +197,6 @@ export function Settings({ navigateTo }: SettingsProps) {
             </div>
           </div>
 
-          {/* Appearance */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-[#023047] to-[#034563] rounded-xl flex items-center justify-center shadow-lg">
@@ -242,7 +237,6 @@ export function Settings({ navigateTo }: SettingsProps) {
             </div>
           </div>
 
-          {/* Preferences */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-[#023047] to-[#034563] rounded-xl flex items-center justify-center shadow-lg">
@@ -289,7 +283,6 @@ export function Settings({ navigateTo }: SettingsProps) {
             </div>
           </div>
 
-          {/* Job Preferences */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center shadow-lg">
@@ -364,7 +357,6 @@ export function Settings({ navigateTo }: SettingsProps) {
             </div>
           </div>
 
-          {/* Data & Privacy */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-[#023047] to-[#034563] rounded-xl flex items-center justify-center shadow-lg">
@@ -429,7 +421,6 @@ export function Settings({ navigateTo }: SettingsProps) {
             </div>
           </div>
 
-          {/* Account Management */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-red-500 to-red-600 rounded-xl flex items-center justify-center shadow-lg">
@@ -451,7 +442,6 @@ export function Settings({ navigateTo }: SettingsProps) {
             </div>
           </div>
 
-          {/* AI Features Info */}
           <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-2xl p-6 border border-[#FFC300]/20">
             <div className="flex items-start gap-4">
               <Sparkles className="w-6 h-6 text-[#FFC300] flex-shrink-0 mt-1" />

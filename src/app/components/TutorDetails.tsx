@@ -30,7 +30,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
   const [selectedDate, setSelectedDate] = useState<string>('');
   const [selectedSlot, setSelectedSlot] = useState<string>('');
 
-  // Mock tutor data
   const tutor = {
     id: '1',
     name: 'Sarah Johnson',
@@ -60,7 +59,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
     certifications: ['AWS Solutions Architect', 'Certified Scrum Master']
   };
 
-  // Available dates (next 7 days)
   const availableDates = [
     { date: '2024-12-16', day: 'Monday', label: 'Today' },
     { date: '2024-12-17', day: 'Tuesday', label: 'Tomorrow' },
@@ -71,7 +69,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
     { date: '2024-12-22', day: 'Sunday', label: 'Dec 22' }
   ];
 
-  // Time slots for selected date
   const timeSlots = [
     { time: '09:00 AM', available: true },
     { time: '10:00 AM', available: true },
@@ -85,7 +82,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
     { time: '07:00 PM', available: true }
   ];
 
-  // Mock reviews
   const reviews = [
     {
       id: '1',
@@ -129,7 +125,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Header */}
           <div className="mb-6">
             <button
               onClick={() => navigateTo('interview-tutor')}
@@ -141,9 +136,7 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* Left Column - Tutor Profile */}
             <div className="lg:col-span-2 space-y-6">
-              {/* Profile Card */}
               <div className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 overflow-hidden">
                 <div className="bg-gradient-to-br from-[#023047] to-[#034563] p-8 relative overflow-hidden">
                   <div className="absolute top-0 right-0 w-64 h-64 bg-[#FFC300]/10 rounded-full -mr-32 -mt-32"></div>
@@ -195,7 +188,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                   </div>
                 </div>
 
-                {/* About */}
                 <div className="p-6 sm:p-8">
                   <h2 className="text-[#000000] text-xl mb-4 flex items-center gap-2">
                     <BookOpen className="w-5 h-5 text-[#FFC300]" />
@@ -203,7 +195,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                   </h2>
                   <p className="text-[#6f6f6f] leading-relaxed mb-6">{tutor.bio}</p>
 
-                  {/* Languages */}
                   <div className="mb-6">
                     <h3 className="text-[#000000] font-medium mb-3 flex items-center gap-2">
                       <Globe className="w-5 h-5 text-[#FFC300]" />
@@ -221,7 +212,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                     </div>
                   </div>
 
-                  {/* Skills */}
                   <div className="mb-6">
                     <h3 className="text-[#000000] font-medium mb-3 flex items-center gap-2">
                       <Target className="w-5 h-5 text-[#FFC300]" />
@@ -239,7 +229,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                     </div>
                   </div>
 
-                  {/* Expertise Areas */}
                   <div className="mb-6">
                     <h3 className="text-[#000000] font-medium mb-3 flex items-center gap-2">
                       <Award className="w-5 h-5 text-[#FFC300]" />
@@ -255,7 +244,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                     </div>
                   </div>
 
-                  {/* Education & Companies */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
                       <h3 className="text-[#000000] font-medium mb-2">Education</h3>
@@ -273,7 +261,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                 </div>
               </div>
 
-              {/* Reviews Section */}
               <div className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 p-6 sm:p-8">
                 <h2 className="text-[#000000] text-xl mb-6 flex items-center gap-2">
                   <Star className="w-5 h-5 text-[#FFC300]" />
@@ -313,7 +300,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
               </div>
             </div>
 
-            {/* Right Column - Booking */}
             <div className="lg:col-span-1">
               <div className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 p-6 sticky top-24">
                 <h2 className="text-[#000000] text-xl mb-6 flex items-center gap-2">
@@ -321,7 +307,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                   Book a Session
                 </h2>
 
-                {/* Select Date */}
                 <div className="mb-6">
                   <h3 className="text-[#000000] font-medium mb-3">Select Date</h3>
                   <div className="space-y-2">
@@ -352,7 +337,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                   </div>
                 </div>
 
-                {/* Select Time Slot */}
                 {selectedDate && (
                   <div className="mb-6">
                     <h3 className="text-[#000000] font-medium mb-3">Select Time</h3>
@@ -377,7 +361,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                   </div>
                 )}
 
-                {/* Session Summary */}
                 {selectedDate && selectedSlot && (
                   <div className="mb-6 p-4 bg-gradient-to-r from-[#f6f6f6] to-white rounded-xl border border-[#d3d3d3]/30">
                     <h3 className="text-[#000000] font-medium mb-3">Session Summary</h3>
@@ -404,7 +387,6 @@ export function TutorDetails({ navigateTo }: TutorDetailsProps) {
                   </div>
                 )}
 
-                {/* Book Button */}
                 <button
                   onClick={handleBooking}
                   disabled={!selectedDate || !selectedSlot}

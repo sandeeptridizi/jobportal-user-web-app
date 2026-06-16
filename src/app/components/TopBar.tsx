@@ -10,7 +10,6 @@ export function TopBar({ navigateTo }: TopBarProps) {
     <div className="fixed top-0 right-0 left-72 bg-white/95 backdrop-blur-md border-b border-[#d3d3d3]/30 shadow-sm z-40">
       <div className="px-4 sm:px-6 lg:px-8 py-4">
         <div className="flex items-center justify-between gap-4">
-          {/* Left - Search Bar */}
           <div className="flex-1 max-w-xl">
             <div className="relative group">
               <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-[#6f6f6f] group-focus-within:text-[#FFC300] transition-colors" />
@@ -22,9 +21,7 @@ export function TopBar({ navigateTo }: TopBarProps) {
             </div>
           </div>
 
-          {/* Right - Icons */}
           <div className="flex items-center gap-2">
-            {/* Saved */}
             <button
               onClick={() => navigateTo('saved')}
               className="relative p-3 text-[#6f6f6f] hover:text-[#023047] hover:bg-[#f6f6f6] rounded-xl transition-all group"
@@ -36,7 +33,6 @@ export function TopBar({ navigateTo }: TopBarProps) {
               </span>
             </button>
 
-            {/* Messages */}
             <button
               onClick={() => navigateTo('chat')}
               className="relative p-3 text-[#6f6f6f] hover:text-[#023047] hover:bg-[#f6f6f6] rounded-xl transition-all group"
@@ -48,7 +44,6 @@ export function TopBar({ navigateTo }: TopBarProps) {
               </span>
             </button>
 
-            {/* Notifications */}
             <button
               onClick={() => navigateTo('notifications')}
               className="relative p-3 text-[#6f6f6f] hover:text-[#023047] hover:bg-[#f6f6f6] rounded-xl transition-all group"
@@ -60,10 +55,8 @@ export function TopBar({ navigateTo }: TopBarProps) {
               </span>
             </button>
 
-            {/* Divider */}
             <div className="w-px h-8 bg-[#d3d3d3]/50"></div>
 
-            {/* Settings */}
             <button
               onClick={() => navigateTo('settings')}
               className="p-3 text-[#6f6f6f] hover:text-[#023047] hover:bg-[#f6f6f6] rounded-xl transition-all group"
@@ -72,7 +65,6 @@ export function TopBar({ navigateTo }: TopBarProps) {
               <Settings className="w-5 h-5 group-hover:scale-110 group-hover:rotate-45 transition-all" />
             </button>
 
-            {/* Profile Avatar */}
             <button
               onClick={() => navigateTo('profile')}
               className="ml-2 relative group"

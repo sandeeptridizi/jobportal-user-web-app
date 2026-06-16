@@ -52,7 +52,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
     setPaymentStatus('processing');
     setShowUpgradeModal(false);
 
-    // Simulate payment processing
     setTimeout(() => {
       setPaymentStatus('success');
     }, 3000);
@@ -78,17 +77,13 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
 
   return (
     <aside className="w-72 bg-[#000000] min-h-screen flex flex-col border-r border-[#d3d3d3]/10 relative overflow-hidden">
-      {/* Subtle gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#023047]/5 via-transparent to-transparent pointer-events-none"></div>
       
-      {/* Logo */}
       <div className="p-6 relative z-10">
         <div className="flex items-center gap-3">
-          {/* AI Swastik Logo with Neural Network Effect */}
           <div className="relative w-12 h-12">
             <div className="absolute inset-0 bg-gradient-to-br from-[#FFC300] via-[#023047] to-[#FFC300] rounded-xl animate-pulse opacity-20 blur-sm"></div>
             <div className="relative w-12 h-12 bg-gradient-to-br from-[#023047] via-[#FFC300]/30 to-[#023047] rounded-xl flex items-center justify-center shadow-lg shadow-[#FFC300]/30 border border-[#FFC300]/20">
-              {/* Swastik Symbol */}
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="text-[#FFC300]">
                 <path d="M12 2V10H20V14H12V22H8V14H0V10H8V2H12Z" fill="currentColor" opacity="0.3"/>
                 <path d="M20 10H14V4H16V8H20V10Z" fill="currentColor"/>
@@ -112,7 +107,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
         </div>
       </div>
 
-      {/* Main Navigation */}
       <nav className="flex-1 px-3 py-4 relative z-10">
         <div className="mb-6">
           {menuItems.map((item) => {
@@ -150,7 +144,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
           })}
         </div>
 
-        {/* Upgrade Card */}
         <div className="mx-1 mb-4 p-4 rounded-2xl bg-gradient-to-br from-[#FFC300] to-[#ffdd57] border border-[#FFC300]/20 relative overflow-hidden cursor-pointer group hover:shadow-lg hover:shadow-[#FFC300]/50 transition-all">
           <div className="absolute top-0 right-0 w-20 h-20 bg-white/10 rounded-full blur-2xl"></div>
           <div className="relative z-10">
@@ -172,7 +165,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
         </div>
       </nav>
 
-      {/* Bottom Menu */}
       <div className="p-3 border-t border-[#d3d3d3]/10 relative z-10">
         <button 
           onClick={() => setShowLogoutModal(true)}
@@ -183,11 +175,9 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
         </button>
       </div>
 
-      {/* Upgrade Plans Modal */}
       {showUpgradeModal && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-[100] p-4 overflow-y-auto">
           <div className="bg-white rounded-2xl max-w-4xl w-full shadow-2xl border border-[#d3d3d3]/30 my-8">
-            {/* Header */}
             <div className="relative p-6 pb-4 border-b border-[#d3d3d3]/30 bg-gradient-to-r from-[#023047] to-[#034563]">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
@@ -208,14 +198,11 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
               </div>
             </div>
 
-            {/* Plans */}
             <div className="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-              {/* Elite Plan */}
               <div className="bg-gradient-to-br from-[#f6f6f6] to-white rounded-2xl p-6 border-2 border-[#d3d3d3] hover:border-[#FFC300] hover:shadow-xl transition-all relative overflow-hidden group">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#FFC300]/10 to-transparent rounded-full blur-2xl"></div>
                 
                 <div className="relative z-10">
-                  {/* Plan Header */}
                   <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center gap-2">
                       <div className="w-10 h-10 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center">
@@ -228,7 +215,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                     </div>
                   </div>
 
-                  {/* Price */}
                   <div className="mb-6">
                     <div className="flex items-end gap-2">
                       <span className="text-[#000000] text-4xl font-bold">₹99</span>
@@ -236,7 +222,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                     </div>
                   </div>
 
-                  {/* Features */}
                   <div className="space-y-3 mb-6">
                     <div className="flex items-start gap-3">
                       <div className="w-5 h-5 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -289,7 +274,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                     </div>
                   </div>
 
-                  {/* CTA Button */}
                   <button 
                     onClick={() => handleChoosePlan('elite')}
                     className="w-full py-3 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] text-[#023047] rounded-xl hover:shadow-lg hover:shadow-[#FFC300]/30 transition-all font-bold group-hover:scale-105"
@@ -299,9 +283,7 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                 </div>
               </div>
 
-              {/* Pro Plan */}
               <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 border-2 border-[#FFC300] hover:shadow-2xl hover:shadow-[#FFC300]/30 transition-all relative overflow-hidden group">
-                {/* Popular Badge */}
                 <div className="absolute top-4 right-4 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] text-[#023047] px-3 py-1 rounded-full text-xs font-bold shadow-lg">
                   POPULAR
                 </div>
@@ -309,7 +291,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                 <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#FFC300]/20 to-transparent rounded-full blur-2xl"></div>
                 
                 <div className="relative z-10">
-                  {/* Plan Header */}
                   <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center gap-2">
                       <div className="w-10 h-10 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center shadow-lg">
@@ -322,7 +303,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                     </div>
                   </div>
 
-                  {/* Price */}
                   <div className="mb-6">
                     <div className="flex items-end gap-2">
                       <span className="text-[#f6f6f6] text-4xl font-bold">₹199</span>
@@ -330,7 +310,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                     </div>
                   </div>
 
-                  {/* Features */}
                   <div className="space-y-3 mb-6">
                     <div className="flex items-start gap-3">
                       <div className="w-5 h-5 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -396,7 +375,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                     </div>
                   </div>
 
-                  {/* CTA Button */}
                   <button 
                     onClick={() => handleChoosePlan('pro')}
                     className="w-full py-3 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] text-[#023047] rounded-xl hover:shadow-lg hover:shadow-[#FFC300]/50 transition-all font-bold group-hover:scale-105"
@@ -407,7 +385,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
               </div>
             </div>
 
-            {/* Footer Note */}
             <div className="px-6 pb-6">
               <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-xl p-4 border border-[#FFC300]/20">
                 <div className="flex items-start gap-3">
@@ -425,11 +402,9 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
         </div>
       )}
 
-      {/* Logout Confirmation Modal */}
       {showLogoutModal && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-[100] p-4">
           <div className="bg-white rounded-2xl max-w-md w-full shadow-2xl border border-[#d3d3d3]/30 animate-in zoom-in-95 duration-200">
-            {/* Header */}
             <div className="relative p-6 pb-4 border-b border-[#d3d3d3]/30">
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-xl flex items-center justify-center shadow-lg">
@@ -448,7 +423,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
               </button>
             </div>
 
-            {/* Body */}
             <div className="p-6">
               <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-xl p-4 border border-[#FFC300]/20 mb-4">
                 <div className="flex items-start gap-3">
@@ -467,7 +441,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
               </p>
             </div>
 
-            {/* Footer */}
             <div className="p-6 pt-0 flex gap-3">
               <button
                 onClick={() => setShowLogoutModal(false)}
@@ -489,21 +462,17 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
         </div>
       )}
 
-      {/* Payment Processing Modal */}
       {paymentStatus === 'processing' && (
         <div className="fixed inset-0 bg-black/70 backdrop-blur-md flex items-center justify-center z-[101] p-4">
           <div className="bg-white rounded-2xl max-w-md w-full shadow-2xl border border-[#d3d3d3]/30 overflow-hidden">
-            {/* Animated Header */}
             <div className="relative p-8 bg-gradient-to-br from-[#023047] via-[#034563] to-[#023047]">
               <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#FFC300]/10 to-transparent animate-pulse"></div>
               
               <div className="relative z-10 flex flex-col items-center">
                 <div className="relative w-20 h-20 mb-4">
-                  {/* Rotating outer ring */}
                   <div className="absolute inset-0 border-4 border-[#FFC300]/20 rounded-full"></div>
                   <div className="absolute inset-0 border-4 border-t-[#FFC300] border-r-transparent border-b-transparent border-l-transparent rounded-full animate-spin"></div>
                   
-                  {/* Inner icon */}
                   <div className="absolute inset-0 flex items-center justify-center">
                     <div className="w-14 h-14 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-full flex items-center justify-center shadow-lg shadow-[#FFC300]/50">
                       <CreditCard className="w-7 h-7 text-[#023047] animate-pulse" />
@@ -518,9 +487,7 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
               </div>
             </div>
 
-            {/* Body */}
             <div className="p-6 space-y-4">
-              {/* Plan Details */}
               <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-xl p-4 border border-[#FFC300]/20">
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-[#6f6f6f] text-sm">Selected Plan</span>
@@ -543,7 +510,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                 </div>
               </div>
 
-              {/* Processing Steps */}
               <div className="space-y-3">
                 <div className="flex items-center gap-3">
                   <div className="w-5 h-5 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-full flex items-center justify-center flex-shrink-0">
@@ -579,7 +545,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                 </div>
               </div>
 
-              {/* Security Note */}
               <div className="flex items-start gap-2 pt-3 border-t border-[#d3d3d3]/20">
                 <Lock className="w-4 h-4 text-[#023047] flex-shrink-0 mt-0.5" />
                 <p className="text-[#6f6f6f] text-xs leading-relaxed">
@@ -591,25 +556,19 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
         </div>
       )}
 
-      {/* Payment Success Modal */}
       {paymentStatus === 'success' && (
         <div className="fixed inset-0 bg-black/70 backdrop-blur-md flex items-center justify-center z-[101] p-4">
           <div className="bg-white rounded-2xl max-w-md w-full shadow-2xl border border-[#d3d3d3]/30 overflow-hidden animate-in zoom-in-95 duration-300">
-            {/* Success Header */}
             <div className="relative p-8 bg-gradient-to-br from-green-500 via-green-600 to-green-700 overflow-hidden">
-              {/* Animated background elements */}
               <div className="absolute inset-0">
                 <div className="absolute top-0 left-1/4 w-32 h-32 bg-white/10 rounded-full blur-3xl animate-pulse"></div>
                 <div className="absolute bottom-0 right-1/4 w-40 h-40 bg-white/10 rounded-full blur-3xl animate-pulse delay-150"></div>
               </div>
 
               <div className="relative z-10 flex flex-col items-center">
-                {/* Success Icon with Animation */}
                 <div className="relative w-24 h-24 mb-4">
-                  {/* Outer expanding ring */}
                   <div className="absolute inset-0 bg-white/30 rounded-full animate-ping"></div>
                   
-                  {/* Main success circle */}
                   <div className="absolute inset-0 bg-white rounded-full flex items-center justify-center shadow-2xl">
                     <CheckCircle2 className="w-14 h-14 text-green-600 animate-in zoom-in-50 duration-500" />
                   </div>
@@ -624,9 +583,7 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
               </div>
             </div>
 
-            {/* Body */}
             <div className="p-6 space-y-4">
-              {/* Plan Activated */}
               <div className="bg-gradient-to-br from-[#FFC300]/20 via-[#ffdd57]/10 to-transparent rounded-xl p-5 border-2 border-[#FFC300] relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-24 h-24 bg-[#FFC300]/20 rounded-full blur-2xl"></div>
                 
@@ -660,7 +617,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                 </div>
               </div>
 
-              {/* Activated Features */}
               <div className="space-y-2">
                 <p className="text-[#000000] font-medium text-sm mb-3">🎉 Premium Features Unlocked:</p>
                 
@@ -690,7 +646,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                 </div>
               </div>
 
-              {/* Transaction Info */}
               <div className="bg-[#f6f6f6] rounded-xl p-4 space-y-1">
                 <div className="flex items-center justify-between text-xs">
                   <span className="text-[#6f6f6f]">Transaction ID</span>
@@ -706,7 +661,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                 </div>
               </div>
 
-              {/* Success Message */}
               <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-xl p-4 border border-[#FFC300]/20">
                 <div className="flex items-start gap-3">
                   <Sparkles className="w-5 h-5 text-[#FFC300] flex-shrink-0 mt-0.5" />
@@ -719,7 +673,6 @@ export function Sidebar({ currentScreen, navigateTo }: SidebarProps) {
                 </div>
               </div>
 
-              {/* Action Button */}
               <button
                 onClick={handleClosePaymentSuccess}
                 className="w-full py-3 bg-gradient-to-r from-[#023047] to-[#034563] text-[#FFC300] rounded-xl hover:shadow-lg hover:shadow-[#023047]/30 transition-all font-bold"

@@ -92,7 +92,6 @@ Best regards`,
   };
 
   const handleSend = () => {
-    // Handle send message logic
     alert('Message sent successfully!');
     navigateTo('application-details');
   };
@@ -105,7 +104,6 @@ Best regards`,
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Back Button */}
           <button
             onClick={() => navigateTo('application-details')}
             className="flex items-center gap-2 text-[#023047] hover:text-[#FFC300] transition-all mb-6 group"
@@ -124,9 +122,7 @@ Best regards`,
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* Main Form */}
             <div className="lg:col-span-2 space-y-6">
-              {/* Recruiter Info Card */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-4">
                   <User className="w-5 h-5 text-[#FFC300]" />
@@ -172,7 +168,6 @@ Best regards`,
                 </div>
               </div>
 
-              {/* Message Form */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-6">
                   <MessageSquare className="w-5 h-5 text-[#FFC300]" />
@@ -180,7 +175,6 @@ Best regards`,
                 </div>
 
                 <div className="space-y-6">
-                  {/* Subject */}
                   <div>
                     <label className="block text-[#000000] font-medium mb-2">
                       Subject
@@ -197,7 +191,6 @@ Best regards`,
                     </select>
                   </div>
 
-                  {/* Message */}
                   <div>
                     <label className="block text-[#000000] font-medium mb-2">
                       Message
@@ -214,7 +207,6 @@ Best regards`,
                     </p>
                   </div>
 
-                  {/* Attachments */}
                   <div>
                     <label className="block text-[#000000] font-medium mb-2">
                       Attachments
@@ -230,7 +222,6 @@ Best regards`,
                     </div>
                   </div>
 
-                  {/* Action Buttons */}
                   <div className="flex flex-col sm:flex-row gap-3 pt-4">
                     <button
                       onClick={handleSend}
@@ -251,9 +242,7 @@ Best regards`,
               </div>
             </div>
 
-            {/* Sidebar */}
             <div className="space-y-6">
-              {/* Message Templates */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-4">
                   <Sparkles className="w-5 h-5 text-[#FFC300]" />
@@ -311,7 +300,6 @@ Best regards`,
                 </div>
               </div>
 
-              {/* Tips */}
               <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 shadow-xl">
                 <div className="flex items-center gap-2 mb-4">
                   <CheckCircle2 className="w-5 h-5 text-[#FFC300]" />
@@ -341,7 +329,6 @@ Best regards`,
                 </ul>
               </div>
 
-              {/* Contact History */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-4">
                   <Clock className="w-5 h-5 text-[#FFC300]" />

@@ -43,7 +43,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
   const handleWithdraw = () => {
     if (confirmText.toLowerCase() === 'withdraw') {
       setShowConfirmation(true);
-      // Simulate withdrawal process
       setTimeout(() => {
         navigateTo('applied-jobs');
       }, 2000);
@@ -95,7 +94,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Back Button */}
           <button
             onClick={() => navigateTo('application-details')}
             className="flex items-center gap-2 text-[#023047] hover:text-[#FFC300] transition-all mb-6 group"
@@ -114,7 +112,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
             </div>
 
             <div className="space-y-6">
-              {/* Warning Card */}
               <div className="bg-gradient-to-r from-[#FFC300]/20 to-[#ffdd57]/20 rounded-2xl p-6 border-2 border-[#FFC300]/50 shadow-lg">
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center flex-shrink-0">
@@ -144,7 +141,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
                 </div>
               </div>
 
-              {/* Application Info */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <h3 className="text-[#000000] font-medium mb-4">Application Details</h3>
                 <div className="space-y-3">
@@ -173,7 +169,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
                 </div>
               </div>
 
-              {/* Withdrawal Form */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-6">
                   <Info className="w-5 h-5 text-[#FFC300]" />
@@ -181,7 +176,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
                 </div>
 
                 <div className="space-y-6">
-                  {/* Reason */}
                   <div>
                     <label className="block text-[#000000] font-medium mb-2">
                       Reason for Withdrawal <span className="text-[#FFC300]">*</span>
@@ -198,7 +192,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
                     </select>
                   </div>
 
-                  {/* Feedback */}
                   <div>
                     <label className="block text-[#000000] font-medium mb-2">
                       Additional Feedback (Optional)
@@ -215,7 +208,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
                     </p>
                   </div>
 
-                  {/* Confirmation Text */}
                   <div>
                     <label className="block text-[#000000] font-medium mb-2">
                       Type "WITHDRAW" to confirm <span className="text-[#FFC300]">*</span>
@@ -231,7 +223,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
                 </div>
               </div>
 
-              {/* What Happens Next */}
               <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 shadow-xl">
                 <div className="flex items-center gap-2 mb-4">
                   <Sparkles className="w-5 h-5 text-[#FFC300]" />
@@ -269,7 +260,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
                 </div>
               </div>
 
-              {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
                 <button
                   onClick={handleWithdraw}
@@ -287,7 +277,6 @@ export function WithdrawApplication({ navigateTo }: WithdrawApplicationProps) {
                 </button>
               </div>
 
-              {/* Help Text */}
               <div className="text-center">
                 <p className="text-[#6f6f6f] text-sm">
                   Changed your mind? You can always come back and reapply if the position is still open.

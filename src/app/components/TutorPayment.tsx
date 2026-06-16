@@ -32,7 +32,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
   const [promoCode, setPromoCode] = useState('');
   const [discount, setDiscount] = useState(0);
 
-  // Mock booking data
   const booking = {
     tutor: {
       name: 'Sarah Johnson',
@@ -68,7 +67,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
       }
     }
     
-    // Simulate payment processing
     alert('Processing payment...');
     setTimeout(() => {
       navigateTo('payment-success');
@@ -83,7 +81,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Header */}
           <div className="mb-6">
             <button
               onClick={() => navigateTo('tutor-details')}
@@ -103,9 +100,7 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* Payment Form */}
             <div className="lg:col-span-2 space-y-6">
-              {/* Security Badge */}
               <div className="bg-gradient-to-r from-[#059669]/10 to-[#047857]/10 rounded-2xl p-4 border border-[#059669]/30">
                 <div className="flex items-center gap-3">
                   <Shield className="w-6 h-6 text-[#059669]" />
@@ -116,7 +111,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                 </div>
               </div>
 
-              {/* Payment Method Selection */}
               <div className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 p-6 sm:p-8">
                 <h2 className="text-[#000000] text-xl mb-6 flex items-center gap-2">
                   <CreditCard className="w-5 h-5 text-[#FFC300]" />
@@ -163,7 +157,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                   </button>
                 </div>
 
-                {/* Card Payment Form */}
                 {paymentMethod === 'card' && (
                   <div className="space-y-4">
                     <div>
@@ -231,7 +224,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                   </div>
                 )}
 
-                {/* PayPal */}
                 {paymentMethod === 'paypal' && (
                   <div className="text-center py-8">
                     <div className="w-20 h-20 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] rounded-2xl flex items-center justify-center mx-auto mb-4">
@@ -245,7 +237,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                   </div>
                 )}
 
-                {/* Wallet */}
                 {paymentMethod === 'wallet' && (
                   <div className="text-center py-8">
                     <div className="w-20 h-20 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] rounded-2xl flex items-center justify-center mx-auto mb-4">
@@ -258,7 +249,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                 )}
               </div>
 
-              {/* Promo Code */}
               <div className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 p-6">
                 <h3 className="text-[#000000] font-medium mb-4 flex items-center gap-2">
                   <Sparkles className="w-5 h-5 text-[#FFC300]" />
@@ -287,7 +277,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                 )}
               </div>
 
-              {/* Cancellation Policy */}
               <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-2xl p-6 border border-[#FFC300]/30">
                 <div className="flex items-start gap-3">
                   <AlertCircle className="w-6 h-6 text-[#FFC300] flex-shrink-0" />
@@ -304,12 +293,10 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
               </div>
             </div>
 
-            {/* Order Summary */}
             <div className="lg:col-span-1">
               <div className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 p-6 sticky top-24">
                 <h2 className="text-[#000000] text-xl mb-6">Order Summary</h2>
 
-                {/* Tutor Info */}
                 <div className="mb-6 p-4 bg-gradient-to-r from-[#f6f6f6] to-white rounded-xl">
                   <div className="flex items-center gap-3 mb-3">
                     <div className="text-4xl">{booking.tutor.image}</div>
@@ -324,7 +311,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                   </div>
                 </div>
 
-                {/* Session Details */}
                 <div className="space-y-3 mb-6 pb-6 border-b border-[#d3d3d3]/30">
                   <div className="flex items-center gap-3 text-sm">
                     <Calendar className="w-5 h-5 text-[#FFC300]" />
@@ -349,7 +335,6 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                   </div>
                 </div>
 
-                {/* Price Breakdown */}
                 <div className="space-y-3 mb-6 pb-6 border-b border-[#d3d3d3]/30">
                   <div className="flex justify-between text-sm">
                     <span className="text-[#6f6f6f]">Session Price</span>
@@ -371,13 +356,11 @@ export function TutorPayment({ navigateTo }: TutorPaymentProps) {
                   )}
                 </div>
 
-                {/* Total */}
                 <div className="flex justify-between items-center mb-6">
                   <span className="text-[#000000] font-medium text-lg">Total</span>
                   <span className="text-[#023047] font-bold text-2xl">₹{total.toFixed(2)}</span>
                 </div>
 
-                {/* Pay Button */}
                 <button
                   onClick={handlePayment}
                   className="w-full py-4 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] text-[#000000] rounded-xl hover:shadow-lg hover:shadow-[#FFC300]/30 transition-all font-medium flex items-center justify-center gap-2 transform hover:scale-105"

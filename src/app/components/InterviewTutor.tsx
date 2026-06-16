@@ -26,7 +26,6 @@ interface InterviewTutorProps {
   navigateTo: (screen: Screen) => void;
 }
 
-// Tutor interface
 interface Tutor {
   id: string;
   name: string;
@@ -54,7 +53,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
   const [priceRange, setPriceRange] = useState<'all' | 'budget' | 'premium'>('all');
   const [sortBy, setSortBy] = useState<'rating' | 'price' | 'experience'>('rating');
 
-  // Filter options
   const skills = [
     'React', 'TypeScript', 'Node.js', 'Python', 'Java', 'System Design',
     'Data Structures', 'Algorithms', 'Leadership', 'Product Management',
@@ -73,7 +71,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
     'German', 'Japanese', 'Korean', 'Portuguese', 'Arabic'
   ];
 
-  // Mock tutors data
   const tutors: Tutor[] = [
     {
       id: '1',
@@ -221,7 +218,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
     }
   ];
 
-  // Filter tutors based on selections
   const filteredTutors = tutors.filter(tutor => {
     const matchesSkills = selectedSkills.length === 0 || 
       selectedSkills.some(skill => tutor.skills.includes(skill));
@@ -273,7 +269,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Header */}
           <div className="mb-6">
             <div className="flex items-center gap-3 mb-2">
               <h1 className="text-[#000000] text-2xl sm:text-3xl">Interview Tutor</h1>
@@ -284,7 +279,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
             <p className="text-[#6f6f6f]">Connect with expert tutors for personalized interview preparation</p>
           </div>
 
-          {/* Stats Banner */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
             <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 shadow-xl">
               <Users className="w-8 h-8 text-[#FFC300] mb-2" />
@@ -311,7 +305,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
             </div>
           </div>
 
-          {/* Search and Sort */}
           <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30 mb-6">
             <div className="flex flex-col md:flex-row gap-4">
               <div className="flex-1 relative">
@@ -350,7 +343,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
-            {/* Filters Sidebar */}
             <div className="lg:col-span-1">
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30 sticky top-24">
                 <div className="flex items-center justify-between mb-6">
@@ -366,7 +358,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
                   </button>
                 </div>
 
-                {/* Skills Filter */}
                 <div className="mb-6">
                   <h4 className="text-[#000000] mb-3 flex items-center gap-2">
                     <Code className="w-4 h-4 text-[#FFC300]" />
@@ -389,7 +380,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
                   </div>
                 </div>
 
-                {/* Job Types Filter */}
                 <div className="mb-6">
                   <h4 className="text-[#000000] mb-3 flex items-center gap-2">
                     <Briefcase className="w-4 h-4 text-[#FFC300]" />
@@ -412,7 +402,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
                   </div>
                 </div>
 
-                {/* Languages Filter */}
                 <div>
                   <h4 className="text-[#000000] mb-3 flex items-center gap-2">
                     <Globe className="w-4 h-4 text-[#FFC300]" />
@@ -437,7 +426,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
               </div>
             </div>
 
-            {/* Tutors Grid */}
             <div className="lg:col-span-3">
               <div className="mb-4 flex items-center justify-between">
                 <p className="text-[#6f6f6f]">
@@ -452,7 +440,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
                     className="bg-white rounded-2xl shadow-xl border border-[#d3d3d3]/30 overflow-hidden hover:border-[#FFC300]/50 transition-all group cursor-pointer"
                     onClick={() => navigateTo('tutor-details')}
                   >
-                    {/* Tutor Header */}
                     <div className="bg-gradient-to-br from-[#023047] to-[#034563] p-6 relative overflow-hidden">
                       <div className="absolute top-0 right-0 w-32 h-32 bg-[#FFC300]/10 rounded-full -mr-16 -mt-16"></div>
                       
@@ -482,7 +469,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
                       </div>
                     </div>
 
-                    {/* Tutor Details */}
                     <div className="p-6">
                       <div className="mb-4">
                         <div className="flex items-center justify-between mb-3">
@@ -520,7 +506,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
                         </div>
                       </div>
 
-                      {/* Skills Tags */}
                       <div className="mb-4">
                         <div className="flex flex-wrap gap-2">
                           {tutor.skills.slice(0, 4).map((skill, idx) => (
@@ -534,13 +519,11 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
                         </div>
                       </div>
 
-                      {/* Availability */}
                       <div className="mb-4 flex items-center gap-2 text-sm">
                         <Clock className="w-4 h-4 text-[#059669]" />
                         <span className="text-[#059669] font-medium">{tutor.availability}</span>
                       </div>
 
-                      {/* Book Button */}
                       <button className="w-full py-3 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] text-[#000000] rounded-xl hover:shadow-lg hover:shadow-[#FFC300]/30 transition-all font-medium flex items-center justify-center gap-2 group-hover:scale-105 transform duration-200">
                         <Calendar className="w-5 h-5" />
                         <span>Book Session</span>
@@ -568,7 +551,6 @@ export function InterviewTutor({ navigateTo }: InterviewTutorProps) {
             </div>
           </div>
 
-          {/* AI Tips */}
           <div className="mt-8 bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 sm:p-8 shadow-xl border border-[#FFC300]/30">
             <div className="flex items-start gap-4">
               <div className="w-12 h-12 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center flex-shrink-0">

@@ -34,7 +34,6 @@ type BuilderStep = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
 export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
   const [currentStep, setCurrentStep] = useState<BuilderStep>(1);
 
-  // Mock data
   const [personalInfo, setPersonalInfo] = useState({
     fullName: 'John Doe',
     email: 'john.doe@email.com',
@@ -527,7 +526,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
       <p className="text-[#6f6f6f] mb-6">Certifications, languages, and achievements</p>
       
       <div className="space-y-8">
-        {/* Certifications */}
         <div>
           <h3 className="text-[#000000] mb-4 flex items-center gap-2">
             <Award className="w-5 h-5 text-[#FFC300]" />
@@ -567,7 +565,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
           </div>
         </div>
 
-        {/* Languages */}
         <div>
           <h3 className="text-[#000000] mb-4 flex items-center gap-2">
             <Globe className="w-5 h-5 text-[#FFC300]" />
@@ -607,7 +604,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
           </button>
         </div>
 
-        {/* Achievements */}
         <div>
           <h3 className="text-[#000000] mb-4 flex items-center gap-2">
             <Star className="w-5 h-5 text-[#FFC300]" />
@@ -654,7 +650,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
       <p className="text-[#6f6f6f] mb-6">Select a template that best represents your professional style</p>
       
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        {/* Modern Template */}
         <div
           onClick={() => setSelectedTemplate('modern')}
           className={`cursor-pointer rounded-2xl p-4 border-2 transition-all ${
@@ -663,19 +658,14 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
               : 'border-[#d3d3d3] bg-white hover:border-[#FFC300]/50'
           }`}
         >
-          {/* Template Preview */}
           <div className="bg-white border border-[#d3d3d3] rounded-lg h-80 mb-4 p-4 overflow-hidden">
-            {/* Modern template design */}
             <div className="space-y-2">
-              {/* Header with accent */}
               <div className="bg-gradient-to-r from-[#023047] to-[#034563] text-white p-3 rounded-lg">
                 <div className="h-3 bg-white/90 rounded w-2/3 mb-1"></div>
                 <div className="h-2 bg-white/70 rounded w-1/2"></div>
               </div>
               
-              {/* Two column layout */}
               <div className="grid grid-cols-3 gap-2 mt-3">
-                {/* Left sidebar */}
                 <div className="space-y-2">
                   <div className="bg-[#023047]/10 p-2 rounded">
                     <div className="h-2 bg-[#023047]/40 rounded w-full mb-1"></div>
@@ -688,7 +678,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
                   </div>
                 </div>
                 
-                {/* Right content */}
                 <div className="col-span-2 space-y-2">
                   <div>
                     <div className="h-2 bg-[#FFC300] rounded w-1/3 mb-2"></div>
@@ -717,7 +706,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
           )}
         </div>
 
-        {/* Classic Template */}
         <div
           onClick={() => setSelectedTemplate('classic')}
           className={`cursor-pointer rounded-2xl p-4 border-2 transition-all ${
@@ -726,18 +714,14 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
               : 'border-[#d3d3d3] bg-white hover:border-[#FFC300]/50'
           }`}
         >
-          {/* Template Preview */}
           <div className="bg-white border border-[#d3d3d3] rounded-lg h-80 mb-4 p-4 overflow-hidden">
-            {/* Classic template design */}
             <div className="space-y-3">
-              {/* Centered header */}
               <div className="text-center border-b-2 border-[#000000] pb-2">
                 <div className="h-3 bg-[#000000] rounded w-1/2 mx-auto mb-1"></div>
                 <div className="h-1.5 bg-[#6f6f6f]/40 rounded w-2/3 mx-auto mb-1"></div>
                 <div className="h-1.5 bg-[#6f6f6f]/40 rounded w-1/2 mx-auto"></div>
               </div>
               
-              {/* Single column content */}
               <div className="space-y-3">
                 <div>
                   <div className="h-2 bg-[#000000] rounded w-1/4 mb-2 border-b border-[#6f6f6f]/30 pb-1"></div>
@@ -774,7 +758,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
           )}
         </div>
 
-        {/* Creative Template */}
         <div
           onClick={() => setSelectedTemplate('creative')}
           className={`cursor-pointer rounded-2xl p-4 border-2 transition-all ${
@@ -783,11 +766,8 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
               : 'border-[#d3d3d3] bg-white hover:border-[#FFC300]/50'
           }`}
         >
-          {/* Template Preview */}
           <div className="bg-white border border-[#d3d3d3] rounded-lg h-80 mb-4 p-4 overflow-hidden">
-            {/* Creative template design */}
             <div className="space-y-2">
-              {/* Asymmetric header */}
               <div className="flex items-start gap-2">
                 <div className="w-12 h-12 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-full flex-shrink-0"></div>
                 <div className="flex-1">
@@ -796,9 +776,7 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
                 </div>
               </div>
               
-              {/* Creative grid layout */}
               <div className="grid grid-cols-5 gap-2 mt-3">
-                {/* Left sidebar with color accent */}
                 <div className="col-span-2 space-y-2">
                   <div className="bg-gradient-to-br from-[#FFC300]/20 to-[#ffdd57]/20 p-2 rounded-lg border-l-4 border-[#FFC300]">
                     <div className="h-1.5 bg-[#023047]/60 rounded w-full mb-1"></div>
@@ -818,7 +796,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
                   </div>
                 </div>
                 
-                {/* Right content */}
                 <div className="col-span-3 space-y-2">
                   <div className="border-l-2 border-[#FFC300] pl-2">
                     <div className="h-2 bg-[#023047] rounded w-2/5 mb-1"></div>
@@ -849,7 +826,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
         </div>
       </div>
 
-      {/* AI Info */}
       <div className="mt-6 bg-gradient-to-r from-[#023047]/5 to-[#FFC300]/5 rounded-2xl p-6 border border-[#d3d3d3]/30">
         <div className="flex items-start gap-3">
           <Sparkles className="w-5 h-5 text-[#FFC300] flex-shrink-0 mt-1" />
@@ -860,7 +836,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
         </div>
       </div>
 
-      {/* Customize Resume Button */}
       <div className="mt-6 flex justify-center">
         <button
           onClick={() => navigateTo('resume-editor')}
@@ -881,9 +856,7 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
       
       <div className="space-y-6">
         <div className="bg-white rounded-2xl p-8 shadow-2xl border-2 border-[#d3d3d3]">
-          {/* Resume Preview */}
           <div className="max-w-4xl mx-auto bg-white border-2 border-[#d3d3d3] p-12 rounded-xl">
-            {/* Header */}
             <div className="text-center mb-8 pb-6 border-b-2 border-[#023047]">
               <h1 className="text-[#000000] text-3xl mb-2">{personalInfo.fullName}</h1>
               <div className="flex flex-wrap justify-center gap-3 text-sm text-[#6f6f6f]">
@@ -900,13 +873,11 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
               </div>
             </div>
 
-            {/* Summary */}
             <div className="mb-6">
               <h2 className="text-[#023047] text-xl mb-3 border-b border-[#d3d3d3] pb-2">Professional Summary</h2>
               <p className="text-[#6f6f6f]">{personalInfo.summary}</p>
             </div>
 
-            {/* Experience */}
             <div className="mb-6">
               <h2 className="text-[#023047] text-xl mb-3 border-b border-[#d3d3d3] pb-2">Experience</h2>
               {experience.map((exp) => (
@@ -921,7 +892,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
               ))}
             </div>
 
-            {/* Education */}
             <div className="mb-6">
               <h2 className="text-[#023047] text-xl mb-3 border-b border-[#d3d3d3] pb-2">Education</h2>
               {education.map((edu) => (
@@ -936,7 +906,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
               ))}
             </div>
 
-            {/* Skills */}
             <div className="mb-6">
               <h2 className="text-[#023047] text-xl mb-3 border-b border-[#d3d3d3] pb-2">Skills</h2>
               <div className="flex flex-wrap gap-2">
@@ -948,7 +917,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
               </div>
             </div>
 
-            {/* Projects */}
             {projects.length > 0 && (
               <div className="mb-6">
                 <h2 className="text-[#023047] text-xl mb-3 border-b border-[#d3d3d3] pb-2">Projects</h2>
@@ -971,7 +939,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
           </div>
         </div>
 
-        {/* Action Buttons */}
         <div className="flex flex-wrap gap-4 justify-center">
           <button 
             onClick={() => navigateTo('resume-editor')}
@@ -1024,7 +991,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Header */}
           <div className="mb-8">
             <div className="flex items-center justify-between flex-wrap gap-4">
               <div>
@@ -1044,9 +1010,7 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
             </div>
           </div>
 
-          {/* Progress Steps */}
           <div className="mb-8 bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
-            {/* Percentage Display */}
             <div className="mb-6">
               <div className="flex items-center justify-between mb-3">
                 <div className="flex items-center gap-2">
@@ -1060,7 +1024,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
                 </div>
               </div>
               
-              {/* Progress Bar */}
               <div className="relative h-3 bg-[#f6f6f6] rounded-full overflow-hidden border border-[#d3d3d3]">
                 <div
                   className={`absolute inset-y-0 left-0 rounded-full transition-all duration-500 ${
@@ -1080,7 +1043,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
                 </div>
               </div>
 
-              {/* Status Message */}
               {Math.round(((currentStep - 1) / totalSteps) * 100) === 100 ? (
                 <div className="mt-3 p-3 bg-gradient-to-r from-[#FFC300]/20 to-[#ffdd57]/20 border border-[#FFC300] rounded-lg">
                   <div className="flex items-center gap-2 text-[#000000]">
@@ -1100,7 +1062,6 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
               )}
             </div>
 
-            {/* Step Icons */}
             <div className="flex items-center justify-between overflow-x-auto">
               {steps.map((step, index) => {
                 const Icon = step.icon;
@@ -1136,12 +1097,10 @@ export function ResumeBuilder({ navigateTo }: ResumeBuilderProps) {
             </div>
           </div>
 
-          {/* Form Content */}
           <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-[#d3d3d3]/30 mb-6">
             {renderContent()}
           </div>
 
-          {/* Navigation Buttons */}
           <div className="flex items-center justify-between gap-4 flex-wrap">
             <button
               onClick={handleBack}

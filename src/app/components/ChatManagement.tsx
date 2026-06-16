@@ -100,7 +100,6 @@ export function ChatManagement({ navigateTo }: ChatManagementProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="flex-1 flex flex-col lg:flex-row pt-20">
-        {/* Chat List */}
         <div className="w-full lg:w-80 bg-white border-r border-[#d3d3d3]/30 flex flex-col shadow-xl">
           <div className="p-6 border-b border-[#d3d3d3]/30">
             <div className="flex items-center gap-2 mb-4">
@@ -148,7 +147,6 @@ export function ChatManagement({ navigateTo }: ChatManagementProps) {
           </div>
         </div>
 
-        {/* Chat Area */}
         <div className="flex-1 flex flex-col bg-white">
           {currentChat ? (
             <>

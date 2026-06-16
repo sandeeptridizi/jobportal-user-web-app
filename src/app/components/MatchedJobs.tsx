@@ -191,7 +191,6 @@ export function MatchedJobs({ navigateTo }: MatchedJobsProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8">
-          {/* Top Navigation Tabs */}
           <div className="mb-6 bg-white rounded-2xl p-2 shadow-lg border border-[#d3d3d3]/30">
             <div className="grid grid-cols-5 gap-2">
               <button
@@ -271,7 +270,6 @@ export function MatchedJobs({ navigateTo }: MatchedJobsProps) {
           </p>
         </div>
 
-        {/* Content based on active tab */}
         {(activeTab === 'jobs' || activeTab === 'internships') && (
           <div className="space-y-6">
             {getCurrentItems().map((job) => (
@@ -279,7 +277,6 @@ export function MatchedJobs({ navigateTo }: MatchedJobsProps) {
               key={job.id} 
               className="bg-white rounded-2xl p-6 shadow-2xl border-2 border-[#FFC300]/50 hover:border-[#FFC300] transition-all relative overflow-hidden"
             >
-              {/* Gradient Background Effect */}
               <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#FFC300]/10 to-transparent rounded-bl-full"></div>
               
               <div className="flex flex-col lg:flex-row items-start gap-4 relative z-10">
@@ -353,7 +350,6 @@ export function MatchedJobs({ navigateTo }: MatchedJobsProps) {
           </div>
         )}
 
-        {/* Freelancing Content */}
         {activeTab === 'freelancing' && (
           <div className="bg-white rounded-2xl p-8 shadow-xl border border-[#d3d3d3]/30">
             <div className="text-center">
@@ -364,7 +360,6 @@ export function MatchedJobs({ navigateTo }: MatchedJobsProps) {
           </div>
         )}
 
-        {/* Courses Content */}
         {activeTab === 'courses' && (
           <div className="bg-white rounded-2xl p-8 shadow-xl border border-[#d3d3d3]/30">
             <div className="text-center">
@@ -375,10 +370,8 @@ export function MatchedJobs({ navigateTo }: MatchedJobsProps) {
           </div>
         )}
 
-        {/* Profile Score Content */}
         {activeTab === 'profile-score' && (
           <div className="space-y-6">
-            {/* Profile Score Overview */}
             <div className="bg-gradient-to-br from-[#FFC300]/10 to-[#ffdd57]/10 rounded-2xl p-8 shadow-xl border border-[#FFC300]/30">
               <div className="flex flex-col md:flex-row items-center justify-between gap-6">
                 <div className="text-center md:text-left">
@@ -420,7 +413,6 @@ export function MatchedJobs({ navigateTo }: MatchedJobsProps) {
               </div>
             </div>
 
-            {/* Score Breakdown */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center justify-between mb-4">
@@ -463,7 +455,6 @@ export function MatchedJobs({ navigateTo }: MatchedJobsProps) {
               </div>
             </div>
 
-            {/* AI Recommendations */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <div className="flex items-center gap-2 mb-4">
                 <Sparkles className="w-5 h-5 text-[#FFC300]" />

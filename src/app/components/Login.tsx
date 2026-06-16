@@ -33,7 +33,6 @@ export function Login({ onLogin, onSignUpClick }: LoginProps) {
       setOtpSent(true);
       setTimer(60);
       setCanResend(false);
-      // Simulate OTP sending
       console.log('OTP sent to:', phone);
     }
   };
@@ -55,19 +54,15 @@ export function Login({ onLogin, onSignUpClick }: LoginProps) {
 
   return (
     <div className="min-h-screen bg-[#000000] flex relative overflow-hidden">
-      {/* Left Side - Hero Section */}
       <div className="hidden lg:flex lg:w-1/2 relative">
-        {/* Gradient Overlay */}
         <div className="absolute inset-0 bg-gradient-to-br from-[#023047] via-[#023047]/90 to-[#000000] z-10"></div>
         
-        {/* Animated Background Pattern */}
         <div className="absolute inset-0">
           <div className="absolute top-20 left-20 w-96 h-96 bg-[#FFC300] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
           <div className="absolute top-40 right-20 w-96 h-96 bg-[#FFC300] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
           <div className="absolute bottom-20 left-40 w-96 h-96 bg-[#FFC300] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
         </div>
 
-        {/* Content */}
         <div className="relative z-20 flex flex-col justify-center px-16 w-full">
           <div className="mb-8">
             <div className="inline-flex items-center gap-3 mb-6">
@@ -112,9 +107,7 @@ export function Login({ onLogin, onSignUpClick }: LoginProps) {
         </div>
       </div>
 
-      {/* Right Side - Login Form */}
       <div className="w-full lg:w-1/2 flex items-center justify-center p-4 sm:p-8 relative bg-[#f6f6f6]">
-        {/* Mobile Logo */}
         <div className="lg:hidden absolute top-8 left-8">
           <div className="flex items-center gap-2">
             <div className="w-10 h-10 bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-xl flex items-center justify-center">

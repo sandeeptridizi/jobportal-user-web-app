@@ -210,7 +210,6 @@ export function AppliedCompanies({ navigateTo }: AppliedCompaniesProps) {
             <p className="text-[#6f6f6f]">Fastest growing companies segmented by tier with AI-powered insights</p>
           </div>
 
-          {/* Tier Filter Tabs */}
           <div className="mb-6">
             <div className="flex items-center gap-2 mb-3">
               <Filter className="w-5 h-5 text-[#FFC300]" />
@@ -270,7 +269,6 @@ export function AppliedCompanies({ navigateTo }: AppliedCompaniesProps) {
             </div>
           </div>
 
-          {/* Tier Stats Cards */}
           {selectedTier === 'all' && (
             <div className="mb-6 grid grid-cols-2 lg:grid-cols-4 gap-3">
               {(Object.keys(tierInfo) as CompanyTier[]).map((tier) => {
@@ -307,7 +305,6 @@ export function AppliedCompanies({ navigateTo }: AppliedCompaniesProps) {
             </div>
           )}
 
-          {/* Active Filter Display */}
           {selectedTier !== 'all' && (
             <div className="mb-6 bg-white rounded-2xl p-3 sm:p-4 shadow-xl border border-[#d3d3d3]/30">
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
@@ -345,7 +342,6 @@ export function AppliedCompanies({ navigateTo }: AppliedCompaniesProps) {
             </div>
           )}
 
-          {/* Companies Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
             {filteredCompanies.map((company) => {
               const info = tierInfo[company.tier];
@@ -355,7 +351,6 @@ export function AppliedCompanies({ navigateTo }: AppliedCompaniesProps) {
                   key={company.id} 
                   className={`bg-white rounded-2xl p-4 sm:p-6 shadow-xl border-2 ${info.borderColor}/30 hover:border-[#FFC300] transition-all transform hover:scale-[1.02]`}
                 >
-                  {/* Tier Badge */}
                   <div className="flex items-center justify-between mb-4">
                     <div className={`flex items-center gap-1.5 sm:gap-2 px-2 py-1 sm:px-3 sm:py-1.5 rounded-xl bg-gradient-to-r ${info.color} shadow-lg`}>
                       <Icon className={`w-3 h-3 sm:w-4 sm:h-4 ${info.textColor}`} />
@@ -396,7 +391,6 @@ export function AppliedCompanies({ navigateTo }: AppliedCompaniesProps) {
                     </div>
                   </div>
 
-                  {/* Additional Info based on Tier */}
                   <div className="mb-4 p-2 sm:p-3 bg-[#f6f6f6] rounded-xl">
                     <div className="flex items-center justify-between text-xs sm:text-sm">
                       {company.tier === 'elite' || company.tier === 'enterprise' ? (
@@ -439,7 +433,6 @@ export function AppliedCompanies({ navigateTo }: AppliedCompaniesProps) {
                       ))}
                     </div>
 
-                    {/* Growth Rate Badge */}
                     <div className="flex items-center justify-between p-3 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl border border-green-200/50 mb-3">
                       <div className="flex items-center gap-2">
                         <Flame className="w-4 h-4 text-green-600" />
@@ -463,7 +456,6 @@ export function AppliedCompanies({ navigateTo }: AppliedCompaniesProps) {
             })}
           </div>
 
-          {/* Empty State */}
           {filteredCompanies.length === 0 && (
             <div className="text-center py-20">
               <div className="w-20 h-20 bg-[#d3d3d3]/30 rounded-full flex items-center justify-center mx-auto mb-4">

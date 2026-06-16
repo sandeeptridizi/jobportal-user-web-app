@@ -114,7 +114,6 @@ export function Dashboard({ navigateTo }: DashboardProps) {
       <main className="flex-1 overflow-x-hidden">
         <TopBar navigateTo={navigateTo} />
         
-        {/* Header Section */}
         <div className="mt-16 bg-gradient-to-br from-[#000000] via-[#023047] to-[#000000] text-white p-8 relative overflow-hidden">
           <div className="absolute inset-0 opacity-10">
             <div className="absolute top-0 right-0 w-96 h-96 bg-[#FFC300] rounded-full blur-3xl"></div>
@@ -141,7 +140,6 @@ export function Dashboard({ navigateTo }: DashboardProps) {
         </div>
 
         <div className="p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto">
-          {/* Stats Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
             {stats.map((stat, index) => {
               const Icon = stat.icon;
@@ -166,9 +164,7 @@ export function Dashboard({ navigateTo }: DashboardProps) {
             })}
           </div>
 
-          {/* Main Content Grid */}
           <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
-            {/* Recent Applications - Takes 2 columns */}
             <div className="xl:col-span-2 bg-white rounded-2xl p-6 shadow-sm border border-[#d3d3d3]/20">
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-2">
@@ -210,7 +206,6 @@ export function Dashboard({ navigateTo }: DashboardProps) {
                           <span>{app.date}</span>
                         </div>
 
-                        {/* Interview Progress */}
                         {app.interviewRounds && (
                           <div className="mb-2">
                             <div className="flex items-center gap-2 mb-1">
@@ -233,7 +228,6 @@ export function Dashboard({ navigateTo }: DashboardProps) {
                           </div>
                         )}
 
-                        {/* Online Interview Details */}
                         {app.onlineInterview && (
                           <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-lg p-2 border border-[#FFC300]/30 mt-2">
                             <div className="flex items-center gap-2 mb-1">
@@ -266,9 +260,7 @@ export function Dashboard({ navigateTo }: DashboardProps) {
               </div>
             </div>
 
-            {/* AI Matches Sidebar */}
             <div className="xl:col-span-1 space-y-6">
-              {/* AI Matches Card */}
               <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 text-white shadow-xl">
                 <div className="flex items-center gap-2 mb-4">
                   <div className="w-10 h-10 bg-[#FFC300] rounded-xl flex items-center justify-center">
@@ -310,7 +302,6 @@ export function Dashboard({ navigateTo }: DashboardProps) {
                 </button>
               </div>
 
-              {/* Profile Strength */}
               <div className="bg-white rounded-2xl p-6 shadow-sm border border-[#d3d3d3]/20">
                 <div className="flex items-center gap-2 mb-4">
                   <Award className="w-5 h-5 text-[#FFC300]" />

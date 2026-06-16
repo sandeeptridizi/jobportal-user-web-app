@@ -112,7 +112,6 @@ export function RecentJobs({ navigateTo }: RecentJobsProps) {
               key={job.id} 
               className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30 hover:border-[#FFC300] transition-all transform hover:scale-[1.02] relative overflow-hidden group"
             >
-              {/* AI Match Badge */}
               <div className="absolute top-4 right-4 flex items-center gap-1 bg-gradient-to-r from-[#FFC300] to-[#ffdd57] px-3 py-1 rounded-full shadow-lg z-10">
                 <TrendingUp className="w-3 h-3 text-[#023047]" />
                 <span className="text-[#023047] text-sm font-medium">{job.match}%</span>
@@ -154,7 +153,6 @@ export function RecentJobs({ navigateTo }: RecentJobsProps) {
                 </div>
               </div>
 
-              {/* AI Insight */}
               <div className="mb-4 p-3 bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-xl border border-[#FFC300]/20">
                 <div className="flex items-center gap-2 text-sm">
                   <Sparkles className="w-4 h-4 text-[#FFC300]" />

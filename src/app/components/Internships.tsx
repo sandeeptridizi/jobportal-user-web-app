@@ -21,7 +21,6 @@ export function Internships({ navigateTo }: InternshipsProps) {
     duration: 'all'
   });
 
-  // All Internships Data
   const allInternships = [
     {
       id: 'int1',
@@ -129,10 +128,8 @@ export function Internships({ navigateTo }: InternshipsProps) {
     }
   ];
 
-  // AI Matched Internships (high match percentage)
   const aiMatchedInternships = allInternships.filter(internship => internship.match >= 88);
 
-  // Recent Internships (posted within last 24 hours)
   const recentInternships = allInternships.filter(internship => 
     internship.postedDate.includes('hours ago') || internship.postedDate === '1 day ago'
   );
@@ -178,7 +175,6 @@ export function Internships({ navigateTo }: InternshipsProps) {
             <p className="text-[#6f6f6f]">Discover internship opportunities matched to your profile</p>
           </div>
 
-          {/* Tabs */}
           <div className="mb-6 bg-white rounded-2xl p-2 shadow-lg border border-[#d3d3d3]/30">
             <div className="grid grid-cols-2 lg:grid-cols-3 gap-2">
               {tabs.map((tab) => {
@@ -216,7 +212,6 @@ export function Internships({ navigateTo }: InternshipsProps) {
             </div>
           </div>
 
-          {/* Search & Filters */}
           <div className="mb-6">
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex-1 relative group">
@@ -296,7 +291,6 @@ export function Internships({ navigateTo }: InternshipsProps) {
             )}
           </div>
 
-          {/* Internship Cards */}
           <div className="space-y-4">
             {getCurrentInternships().map((internship) => (
               <div 

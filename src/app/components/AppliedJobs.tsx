@@ -181,7 +181,6 @@ export function AppliedJobs({ navigateTo }: AppliedJobsProps) {
           <p className="text-[#6f6f6f]">Track all your {activeTab === 'jobs' ? 'job' : 'internship'} applications with AI insights</p>
         </div>
 
-        {/* Top Menu Tabs */}
         <div className="mb-6 bg-white rounded-2xl p-2 shadow-lg border border-[#d3d3d3]/30">
           <div className="grid grid-cols-2 gap-2">
             <button
@@ -283,7 +282,6 @@ export function AppliedJobs({ navigateTo }: AppliedJobsProps) {
                       )}
                     </div>
 
-                    {/* Interview Progress */}
                     {activeTab === 'jobs' && 'interviewRounds' in item && (
                       <div className="mb-3">
                         <div className="flex items-center gap-2 mb-2">
@@ -306,7 +304,6 @@ export function AppliedJobs({ navigateTo }: AppliedJobsProps) {
                       </div>
                     )}
 
-                    {/* Online Interview Details */}
                     {activeTab === 'jobs' && 'onlineInterview' in item && item.onlineInterview && (
                       <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-xl p-3 border border-[#FFC300]/30">
                         <div className="flex items-center gap-2 mb-2">

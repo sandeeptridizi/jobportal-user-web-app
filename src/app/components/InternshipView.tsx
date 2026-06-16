@@ -10,7 +10,6 @@ interface InternshipViewProps {
 export function InternshipView({ navigateTo }: InternshipViewProps) {
   const [isSaved, setIsSaved] = useState(false);
 
-  // Sample internship data
   const internship = {
     id: 'int1',
     title: 'Frontend Developer Intern',
@@ -61,7 +60,6 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
       <Sidebar currentScreen="internships" navigateTo={navigateTo} />
       
       <main className="flex-1 p-4 sm:p-6 lg:p-8">
-        {/* Back Button */}
         <button 
           onClick={() => navigateTo('internships')}
           className="flex items-center gap-2 text-[#6f6f6f] hover:text-[#023047] mb-6 transition-all group"
@@ -70,7 +68,6 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
           <span>Back to Internships</span>
         </button>
 
-        {/* Internship Header */}
         <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border-2 border-[#FFC300]/30 mb-6">
           <div className="flex flex-col lg:flex-row gap-6 items-start justify-between">
             <div className="flex gap-4 flex-1">
@@ -139,7 +136,6 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
           </div>
         </div>
 
-        {/* AI Insights */}
         <div className="bg-gradient-to-br from-[#FFC300]/10 to-[#ffdd57]/10 rounded-2xl p-6 border-2 border-[#FFC300]/30 mb-6">
           <div className="flex items-center gap-2 mb-4">
             <Sparkles className="w-5 h-5 text-[#FFC300]" />
@@ -156,15 +152,12 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {/* Main Content */}
           <div className="lg:col-span-2 space-y-6">
-            {/* Description */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">About This Internship</h2>
               <p className="text-[#6f6f6f] leading-relaxed">{internship.description}</p>
             </div>
 
-            {/* Responsibilities */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">What You'll Do</h2>
               <ul className="space-y-3">
@@ -177,7 +170,6 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
               </ul>
             </div>
 
-            {/* Requirements */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">What We're Looking For</h2>
               <ul className="space-y-3">
@@ -190,7 +182,6 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
               </ul>
             </div>
 
-            {/* Benefits */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">What We Offer</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -204,9 +195,7 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
             </div>
           </div>
 
-          {/* Sidebar */}
           <div className="space-y-6">
-            {/* Required Skills */}
             <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
               <h2 className="text-[#000000] text-xl mb-4">Required Skills</h2>
               <div className="flex flex-wrap gap-2">
@@ -221,7 +210,6 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
               </div>
             </div>
 
-            {/* Internship Details */}
             <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 shadow-xl text-white">
               <h2 className="text-xl mb-4">Internship Details</h2>
               <div className="space-y-3">
@@ -248,7 +236,6 @@ export function InternshipView({ navigateTo }: InternshipViewProps) {
               </div>
             </div>
 
-            {/* Apply CTA */}
             <div className="bg-gradient-to-br from-[#FFC300] to-[#ffdd57] rounded-2xl p-6 shadow-xl">
               <h3 className="text-[#023047] text-lg mb-2">Ready to Apply?</h3>
               <p className="text-[#023047]/80 text-sm mb-4">

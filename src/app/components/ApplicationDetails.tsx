@@ -33,7 +33,6 @@ interface ApplicationDetailsProps {
 }
 
 export function ApplicationDetails({ navigateTo, applicationData }: ApplicationDetailsProps) {
-  // Default data if none is provided
   const application = applicationData || {
     id: '1',
     company: 'TechCorp Inc.',
@@ -134,7 +133,6 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Back Button */}
           <button
             onClick={() => navigateTo('applied-jobs')}
             className="flex items-center gap-2 text-[#023047] hover:text-[#FFC300] transition-all mb-6 group"
@@ -144,9 +142,7 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
           </button>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* Main Content */}
             <div className="lg:col-span-2 space-y-6">
-              {/* Job Header Card */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-start gap-4 mb-6">
                   <div className="w-16 h-16 bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg">
@@ -177,7 +173,6 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
                   </div>
                 </div>
 
-                {/* AI Match Score */}
                 <div className="bg-gradient-to-r from-[#FFC300]/10 to-[#ffdd57]/10 rounded-xl p-4 border border-[#FFC300]/30">
                   <div className="flex items-center justify-between mb-3">
                     <div className="flex items-center gap-2">
@@ -198,7 +193,6 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
                 </div>
               </div>
 
-              {/* Application Timeline */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-6">
                   <Target className="w-5 h-5 text-[#FFC300]" />
@@ -244,7 +238,6 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
                 </div>
               </div>
 
-              {/* Job Description */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-4">
                   <FileText className="w-5 h-5 text-[#FFC300]" />
@@ -260,7 +253,6 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
                 </ul>
               </div>
 
-              {/* Responsibilities */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-4">
                   <BookOpen className="w-5 h-5 text-[#FFC300]" />
@@ -277,9 +269,7 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
               </div>
             </div>
 
-            {/* Sidebar */}
             <div className="space-y-6">
-              {/* Quick Info */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <h3 className="text-[#000000] font-medium mb-4">Quick Information</h3>
                 <div className="space-y-4">
@@ -327,7 +317,6 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
                 </div>
               </div>
 
-              {/* Skills Match Breakdown */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
                 <div className="flex items-center gap-2 mb-4">
                   <Code className="w-5 h-5 text-[#FFC300]" />
@@ -362,7 +351,6 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
                 </div>
               </div>
 
-              {/* Company Contact */}
               <div className="bg-gradient-to-br from-[#023047] to-[#034563] rounded-2xl p-6 shadow-xl">
                 <h3 className="text-[#f6f6f6] font-medium mb-4">Company Contact</h3>
                 <div className="space-y-3">
@@ -381,7 +369,6 @@ export function ApplicationDetails({ navigateTo, applicationData }: ApplicationD
                 </div>
               </div>
 
-              {/* Actions */}
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30 space-y-3">
                 <button 
                   onClick={() => navigateTo('company-view')}

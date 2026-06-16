@@ -201,7 +201,6 @@ export function Notifications({ navigateTo }: NotificationsProps) {
         <TopBar navigateTo={navigateTo} />
         
         <div className="pt-20 px-4 sm:px-6 lg:px-8 pb-8">
-          {/* Header */}
           <div className="mb-8">
             <div className="flex items-center justify-between mb-2">
               <div className="flex items-center gap-2">
@@ -257,7 +256,6 @@ export function Notifications({ navigateTo }: NotificationsProps) {
             </button>
           </div>
 
-          {/* Notifications List */}
           <div className="space-y-4">
             {filteredNotifications.length === 0 ? (
               <div className="bg-white rounded-2xl p-12 shadow-xl border border-[#d3d3d3]/30 text-center">
@@ -280,12 +278,10 @@ export function Notifications({ navigateTo }: NotificationsProps) {
                   }`}
                 >
                   <div className="flex items-start gap-4">
-                    {/* Icon */}
                     <div className={`w-12 h-12 rounded-full bg-gradient-to-r ${getNotificationColor(notification.type)} flex items-center justify-center text-white flex-shrink-0`}>
                       {getNotificationIcon(notification.type)}
                     </div>
 
-                    {/* Content */}
                     <div className="flex-1 min-w-0">
                       <div className="flex items-start justify-between gap-4 mb-2">
                         <div className="flex-1">
@@ -295,7 +291,6 @@ export function Notifications({ navigateTo }: NotificationsProps) {
                           <p className="text-[#6f6f6f] text-sm">{notification.message}</p>
                         </div>
                         
-                        {/* Delete Button */}
                         <button
                           onClick={() => deleteNotification(notification.id)}
                           className="opacity-0 group-hover:opacity-100 p-2 text-[#6f6f6f] hover:text-red-500 hover:bg-red-50 rounded-lg transition-all"
@@ -305,7 +300,6 @@ export function Notifications({ navigateTo }: NotificationsProps) {
                         </button>
                       </div>
 
-                      {/* Footer */}
                       <div className="flex items-center justify-between gap-4 mt-3">
                         <div className="flex items-center gap-2 text-[#6f6f6f] text-xs">
                           <Clock className="w-3.5 h-3.5" />
@@ -335,7 +329,6 @@ export function Notifications({ navigateTo }: NotificationsProps) {
             )}
           </div>
 
-          {/* Stats */}
           {notifications.length > 0 && (
             <div className="mt-8 grid grid-cols-1 md:grid-cols-4 gap-4">
               <div className="bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">

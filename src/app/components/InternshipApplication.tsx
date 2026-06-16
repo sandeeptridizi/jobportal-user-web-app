@@ -11,7 +11,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
   const [currentStep, setCurrentStep] = useState(1);
   const [showSuccessModal, setShowSuccessModal] = useState(false);
   const [formData, setFormData] = useState({
-    // Step 1: Personal Information
     firstName: '',
     lastName: '',
     email: '',
@@ -20,18 +19,15 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
     linkedin: '',
     github: '',
     
-    // Step 2: Education
     university: '',
     degree: '',
     major: '',
     graduationYear: '',
     gpa: '',
     
-    // Step 3: Resume & Portfolio
     resumeFile: null as File | null,
     portfolioUrl: '',
     
-    // Step 4: Motivation
     motivation: '',
     skills: '',
     availability: ''
@@ -56,7 +52,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
   };
 
   const handleSubmit = () => {
-    // Handle application submission
     setShowSuccessModal(true);
   };
 
@@ -73,7 +68,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
       <Sidebar currentScreen="internships" navigateTo={navigateTo} />
       
       <main className="flex-1 p-4 sm:p-6 lg:p-8">
-        {/* Back Button */}
         <button 
           onClick={() => navigateTo('internship-view')}
           className="flex items-center gap-2 text-[#6f6f6f] hover:text-[#023047] mb-6 transition-all group"
@@ -82,7 +76,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
           <span>Back to Internship Details</span>
         </button>
 
-        {/* Header */}
         <div className="mb-8">
           <div className="flex items-center gap-2 mb-2">
             <h1 className="text-[#000000] text-2xl sm:text-3xl lg:text-4xl">Internship Application</h1>
@@ -91,7 +84,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
           <p className="text-[#6f6f6f]">Frontend Developer Intern at TechCorp Inc.</p>
         </div>
 
-        {/* Progress Steps */}
         <div className="mb-8 bg-white rounded-2xl p-6 shadow-xl border border-[#d3d3d3]/30">
           <div className="flex items-center justify-between">
             {steps.map((step, index) => {
@@ -128,9 +120,7 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
           </div>
         </div>
 
-        {/* Form Content */}
         <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-[#d3d3d3]/30 mb-6">
-          {/* Step 1: Personal Information */}
           {currentStep === 1 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Personal Information</h2>
@@ -211,7 +201,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
             </div>
           )}
 
-          {/* Step 2: Education */}
           {currentStep === 2 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Educational Background</h2>
@@ -279,7 +268,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
             </div>
           )}
 
-          {/* Step 3: Resume & Portfolio */}
           {currentStep === 3 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Resume & Portfolio</h2>
@@ -322,7 +310,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
             </div>
           )}
 
-          {/* Step 4: Motivation & Skills */}
           {currentStep === 4 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Motivation & Skills</h2>
@@ -371,7 +358,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
             </div>
           )}
 
-          {/* Step 5: Review & Submit */}
           {currentStep === 5 && (
             <div>
               <h2 className="text-[#000000] text-2xl mb-2">Review Your Application</h2>
@@ -456,7 +442,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
           )}
         </div>
 
-        {/* Navigation Buttons */}
         <div className="flex justify-between">
           <button
             onClick={handleBack}
@@ -489,7 +474,6 @@ export function InternshipApplication({ navigateTo }: InternshipApplicationProps
         </div>
       </main>
 
-      {/* Success Modal */}
       {showSuccessModal && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4">
           <div className="bg-white rounded-3xl p-8 max-w-md w-full mx-auto shadow-2xl border-2 border-[#FFC300]/30 animate-in">

@@ -36,7 +36,6 @@ export function SignUp({ onSignUp, onBackToLogin }: SignUpProps) {
 
   return (
     <div className="min-h-screen bg-[#000000] flex relative overflow-hidden">
-      {/* Left Side - Hero Section */}
       <div className="hidden lg:flex lg:w-1/2 relative">
         <div className="absolute inset-0 bg-gradient-to-br from-[#023047] via-[#023047]/90 to-[#000000] z-10"></div>
         
@@ -85,7 +84,6 @@ export function SignUp({ onSignUp, onBackToLogin }: SignUpProps) {
         </div>
       </div>
 
-      {/* Right Side - Sign Up Form */}
       <div className="w-full lg:w-1/2 flex items-center justify-center p-4 sm:p-8 relative bg-[#f6f6f6]">
         <div className="lg:hidden absolute top-8 left-8">
           <div className="flex items-center gap-2">
